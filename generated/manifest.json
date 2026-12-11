@@ -1,0 +1,3171 @@
+{
+  "generatedAt": "2026-12-11T11:07:29.820Z",
+  "characters": [
+    {
+      "id": "demo-05-amber-maid",
+      "name": "绯珀 · 琥珀红茶女仆长",
+      "subtitle": "UR旗舰外骨骼版 · 18骨骼2-Bone IK + 1024px面部图集 + 4手绘表情 + NoobAI琉璃花房 + 1080p大片 + 真人语音",
+      "sourceImageUrl": "generated/demo-05-amber-maid/src_img.webp",
+      "sceneBackgroundUrl": "generated/demo-05-amber-maid/scene_bg.webp",
+      "story": {
+        "title": "绯珀 · 艾琳娜 · 克里姆森",
+        "englishTitle": "AMBER · SCARLET-TEA HEAD MAID OF THE GOLDEN SALON",
+        "era": "维多利亚黄昏 · 琥珀红茶时刻",
+        "setting": "落日鎏金 · 维多利亚琉璃茶室",
+        "quote": "哼……茶温刚好 85 度，多一秒就苦了。还不快坐好，一直盯着我看像什么话？",
+        "bio": "掌管黄昏玻璃花房红茶沙龙的傲娇女仆长。炽烈赤铜螺旋卷发在落日琥珀光束下闪耀，半眯琥珀金眸与右眼泪痣写满挑剔与矜持，背后曳地的巨型象牙白双缎带缀着古董黄铜星饰。嘴上永远不饶人，却会在阁下轻抚发带、轻拽星饰缎带或划破 20D 黑丝时从冷淡警戒一路破防至耳尖绯红、口嫌体直。",
+        "traits": [
+          "1.5K 全身 + 1024px 独立面部高密图集",
+          "4 张 2K 画师手绘表情差分 (傲娇/害羞/魅惑/惊讶)",
+          "左右双星饰巨型象牙缎带独立物理与抓拉",
+          "专属落日琥珀沙龙 + 11 句真人配音实时口型"
+        ],
+        "lightingNote": "落日紫金暮光穿透铁艺花窗 + WebGL2 实时发丝轮廓逆光 + 黑曜石镜面地板 60 FPS 倒影 + 前景玫瑰花瓣景深",
+        "craftNote": "NoobAI-XL 1.1 同源 2K 角色与刀锋锐利琉璃茶室 + NB3 18骨骼分臂/1024px面部图集/4手绘表情/手绘撕丝 + Omni 1.2 无缝大片 + Gemini 3.8 TTS"
+      },
+      "width": 1536,
+      "height": 2304,
+      "createdAt": "2026-12-11T06:08:12.000Z",
+      "stats": {
+        "totalLayers": 22,
+        "apiCalls": 14,
+        "model": "NoobAI-XL 1.1 + NB3 22-Layer Spine2D 3-Seg Arms + Cubism 16/16 + Omni 1.2 + TTS",
+        "resolution": "1.5K Body + 1K Face Atlas"
+      },
+      "skinColor": [
+        254,
+        244,
+        239
+      ],
+      "landmarks": {
+        "headCenter": {
+          "x": 0.518,
+          "y": 0.133
+        },
+        "headRadius": {
+          "rx": 0.082,
+          "ry": 0.066
+        },
+        "neckPivot": {
+          "x": 0.5055,
+          "y": 0.1992
+        },
+        "leftEye": {
+          "x": 0.4821,
+          "y": 0.1432,
+          "rx": 0.028,
+          "ry": 0.008
+        },
+        "rightEye": {
+          "x": 0.5514,
+          "y": 0.1571,
+          "rx": 0.028,
+          "ry": 0.008
+        },
+        "leftBrow": {
+          "w": 0.044,
+          "x": 0.488,
+          "y": 0.128
+        },
+        "rightBrow": {
+          "w": 0.038,
+          "x": 0.562,
+          "y": 0.141
+        },
+        "mouth": {
+          "x": 0.5111,
+          "y": 0.1805,
+          "rx": 0.0088,
+          "ry": 0.005
+        },
+        "leftCheek": {
+          "r": 0.016,
+          "x": 0.476,
+          "y": 0.163
+        },
+        "rightCheek": {
+          "r": 0.015,
+          "x": 0.555,
+          "y": 0.175
+        },
+        "chestCenter": {
+          "r": 0.048,
+          "x": 0.525,
+          "y": 0.292
+        },
+        "hairRoots": [
+          {
+            "layerId": "hair_tail_l",
+            "stiffness": 0.35,
+            "tipX": 0.345,
+            "tipY": 0.395,
+            "x": 0.432,
+            "y": 0.165
+          },
+          {
+            "layerId": "hair_tail_r",
+            "stiffness": 0.35,
+            "tipX": 0.695,
+            "tipY": 0.388,
+            "x": 0.592,
+            "y": 0.175
+          },
+          {
+            "layerId": "front_hair",
+            "stiffness": 0.65,
+            "tipX": 0.522,
+            "tipY": 0.155,
+            "x": 0.528,
+            "y": 0.068
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "back_hair",
+          "label": "后发 · 赤铜卷发瀑布",
+          "catchlightTag": "back hair",
+          "role": "back_hair",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/01_back_hair.webp",
+          "zIndex": 0,
+          "zDepth": -0.6,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.5167,
+            "y": 0.1101
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9132,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3138,
+              0.0599,
+              0.4134,
+              0.3559
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_l",
+          "label": "左侧赤铜螺旋垂卷",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/02_hair_tail_l.webp",
+          "zIndex": 1,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.432,
+            "y": 0.165
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9799,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3138,
+              0.0655,
+              0.1888,
+              0.3338
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_r",
+          "label": "右侧赤铜螺旋垂卷",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/03_hair_tail_r.webp",
+          "zIndex": 2,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.592,
+            "y": 0.175
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9852,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5208,
+              0.1541,
+              0.2064,
+              0.2422
+            ]
+          }
+        },
+        {
+          "id": "back_ribbon_l",
+          "label": "左后腰巨型象牙缎带 · 黄铜星饰",
+          "catchlightTag": "back ribbon left",
+          "role": "back_ribbon_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/04a_back_ribbon_l.webp",
+          "zIndex": 3,
+          "zDepth": -0.15,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.485,
+            "y": 0.345
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9562,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1875,
+              0.3338,
+              0.3359,
+              0.4918
+            ]
+          }
+        },
+        {
+          "id": "back_ribbon_r",
+          "label": "右后腰巨型象牙缎带 · 黄铜星饰",
+          "catchlightTag": "back ribbon right",
+          "role": "back_ribbon_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/04b_back_ribbon_r.webp",
+          "zIndex": 4,
+          "zDepth": -0.15,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.545,
+            "y": 0.345
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9653,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5072,
+              0.3299,
+              0.3066,
+              0.4714
+            ]
+          }
+        },
+        {
+          "id": "body",
+          "label": "素体 · 无袖束腰/安全裤/瓷白光腿(外骨骼)",
+          "catchlightTag": "topwear",
+          "role": "body",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/05_body.webp",
+          "zIndex": 5,
+          "zDepth": 0.1,
+          "gridCols": 36,
+          "gridRows": 48,
+          "pivot": {
+            "x": 0.5167,
+            "y": 0.9588
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.8808,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3372,
+              0.1719,
+              0.3652,
+              0.7873
+            ]
+          }
+        },
+        {
+          "id": "stocking_l",
+          "label": "左侧20D手绘可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-l",
+          "role": "stocking_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/06_stocking_l.webp",
+          "zIndex": 6,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.4264,
+            "y": 0.7306
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9757,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3379,
+              0.5447,
+              0.1771,
+              0.4132
+            ]
+          },
+          "tornImageUrl": "generated/demo-05-amber-maid/optimized/06_stocking_l_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.4545,
+              "v": 0.596,
+              "r": 0.044
+            },
+            {
+              "u": 0.4475,
+              "v": 0.6484,
+              "r": 0.0481
+            }
+          ]
+        },
+        {
+          "id": "stocking_r",
+          "label": "右侧20D手绘可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-r",
+          "role": "stocking_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/07_stocking_r.webp",
+          "zIndex": 7,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.6335,
+            "y": 0.7244
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9784,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5651,
+              0.5516,
+              0.1367,
+              0.3841
+            ]
+          },
+          "tornImageUrl": "generated/demo-05-amber-maid/optimized/07_stocking_r_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.6244,
+              "v": 0.6009,
+              "r": 0.044
+            },
+            {
+              "u": 0.6079,
+              "v": 0.6555,
+              "r": 0.0513
+            },
+            {
+              "u": 0.6459,
+              "v": 0.7259,
+              "r": 0.0533
+            }
+          ]
+        },
+        {
+          "id": "garter_l",
+          "label": "左侧银菱扣吊袜带 · 动态解扣",
+          "catchlightTag": "garter-l",
+          "role": "garter_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/08_garter_l.webp",
+          "zIndex": 8,
+          "zDepth": 0.19,
+          "gridCols": 14,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.47,
+            "y": 0.474
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9991,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4609,
+              0.474,
+              0.0182,
+              0.0924
+            ]
+          }
+        },
+        {
+          "id": "garter_r",
+          "label": "右侧银菱扣吊袜带 · 动态解扣",
+          "catchlightTag": "garter-r",
+          "role": "garter_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/09_garter_r.webp",
+          "zIndex": 9,
+          "zDepth": 0.19,
+          "gridCols": 14,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.6275,
+            "y": 0.4753
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9992,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.6191,
+              0.4753,
+              0.0169,
+              0.0946
+            ]
+          }
+        },
+        {
+          "id": "shoes_front",
+          "label": "黑蕾丝绑带细跟高跟鞋 · 前景遮罩",
+          "catchlightTag": "shoes-front",
+          "role": "shoes_front",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/10_shoes_front.webp",
+          "zIndex": 10,
+          "zDepth": 0.22,
+          "gridCols": 22,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.5198,
+            "y": 0.9588
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9891,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3372,
+              0.8351,
+              0.3652,
+              0.1241
+            ]
+          }
+        },
+        {
+          "id": "skirt",
+          "label": "维多利亚黑纱裙与刺绣白蕾丝围裙",
+          "catchlightTag": "skirt",
+          "role": "skirt",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/11_skirt.webp",
+          "zIndex": 11,
+          "zDepth": 0.26,
+          "gridCols": 38,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5381,
+            "y": 0.382
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9442,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3229,
+              0.3403,
+              0.4303,
+              0.1897
+            ]
+          }
+        },
+        {
+          "id": "arm_upper_r",
+          "label": "右上臂直筒袖 · Spine2D 刚性段骨",
+          "catchlightTag": "right upper arm",
+          "role": "arm_upper_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12b1_upper_r.webp",
+          "zIndex": 12,
+          "zDepth": 0.26,
+          "gridCols": 24,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.584,
+            "y": 0.228
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9936,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5579,
+              0.2166,
+              0.0814,
+              0.1523
+            ]
+          }
+        },
+        {
+          "id": "arm_forearm_r",
+          "label": "右前臂与蕾丝袖口 · 圆头肘关节",
+          "catchlightTag": "right forearm",
+          "role": "arm_forearm_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12b2_forearm_r.webp",
+          "zIndex": 13,
+          "zDepth": 0.28,
+          "gridCols": 24,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.618,
+            "y": 0.352
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9923,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5931,
+              0.3338,
+              0.138,
+              0.1884
+            ]
+          }
+        },
+        {
+          "id": "arm_puff_r",
+          "label": "右肩独立泡泡袖 · 35% 缓动肩帽",
+          "catchlightTag": "right puff sleeve",
+          "role": "arm_puff_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12b3_puff_r.webp",
+          "zIndex": 14,
+          "zDepth": 0.3,
+          "gridCols": 24,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.584,
+            "y": 0.228
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9952,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5573,
+              0.2127,
+              0.1016,
+              0.1011
+            ]
+          }
+        },
+        {
+          "id": "arm_upper_l",
+          "label": "左上臂直筒袖 · Spine2D 刚性段骨",
+          "catchlightTag": "left upper arm",
+          "role": "arm_upper_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12a1_upper_l.webp",
+          "zIndex": 15,
+          "zDepth": 0.31,
+          "gridCols": 24,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.416,
+            "y": 0.228
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9929,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3848,
+              0.2309,
+              0.0892,
+              0.1424
+            ]
+          }
+        },
+        {
+          "id": "arm_forearm_l",
+          "label": "左前臂与白蕾丝袖口 · 圆头肘关节",
+          "catchlightTag": "left forearm",
+          "role": "arm_forearm_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12a2_forearm_l.webp",
+          "zIndex": 16,
+          "zDepth": 0.33,
+          "gridCols": 24,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.434,
+            "y": 0.354
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9905,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4186,
+              0.3268,
+              0.2572,
+              0.0799
+            ]
+          }
+        },
+        {
+          "id": "arm_puff_l",
+          "label": "左肩独立泡泡袖 · 35% 缓动肩帽",
+          "catchlightTag": "left puff sleeve",
+          "role": "arm_puff_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12a3_puff_l.webp",
+          "zIndex": 17,
+          "zDepth": 0.35,
+          "gridCols": 24,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.416,
+            "y": 0.228
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9933,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3581,
+              0.2148,
+              0.0931,
+              0.1037
+            ]
+          }
+        },
+        {
+          "id": "face",
+          "label": "脸部 · 1024px高密图集/4手绘表情",
+          "catchlightTag": "face",
+          "role": "face",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/13_face.webp",
+          "zIndex": 18,
+          "zDepth": 0.92,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5167,
+            "y": 0.1992
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9884,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4329,
+              0.0894,
+              0.1543,
+              0.1111
+            ]
+          }
+        },
+        {
+          "id": "irides",
+          "label": "双瞳 · 2K琥珀金光视线与星光呼吸",
+          "catchlightTag": "irides-l",
+          "role": "accessory",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/14_irides.webp",
+          "zIndex": 19,
+          "zDepth": 1,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5167,
+            "y": 0.1501
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9995,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4707,
+              0.1359,
+              0.0924,
+              0.0278
+            ]
+          }
+        },
+        {
+          "id": "front_hair",
+          "label": "前发 · 蕾丝发带与赤铜空气刘海",
+          "catchlightTag": "front hair",
+          "role": "front_hair",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/15_front_hair.webp",
+          "zIndex": 20,
+          "zDepth": 1.1,
+          "gridCols": 28,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.5167,
+            "y": 0.0951
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9782,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4128,
+              0.0408,
+              0.2259,
+              0.2439
+            ]
+          }
+        },
+        {
+          "id": "face_closed_eyes",
+          "label": "闭眼表情层 (2K高密 · 保留泪痣)",
+          "catchlightTag": "face-closed",
+          "role": "accessory",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/16_face_closed_eyes.webp",
+          "zIndex": 21,
+          "zDepth": 0.93,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5167,
+            "y": 0.1992
+          },
+          "visible": false,
+          "alphaStats": {
+            "transparentRatio": 0.9884,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4329,
+              0.0894,
+              0.1543,
+              0.1111
+            ]
+          }
+        }
+      ],
+      "lightingTheme": "moonlight",
+      "faceAtlasRect": [
+        0.41694,
+        0.07541,
+        0.60324,
+        0.21452
+      ],
+      "expressionLayers": {
+        "tsun": "generated/demo-05-amber-maid/optimized/17_face_tsun.webp",
+        "shy": "generated/demo-05-amber-maid/optimized/18_face_shy.webp",
+        "smug": "generated/demo-05-amber-maid/optimized/19_face_smug.webp",
+        "surprised": "generated/demo-05-amber-maid/optimized/20_face_surprised.webp"
+      },
+      "voiceBank": {
+        "greeting": "generated/demo-05-amber-maid/voice/greeting.mp3",
+        "headpat": "generated/demo-05-amber-maid/voice/headpat.mp3",
+        "cheek": "generated/demo-05-amber-maid/voice/cheek.mp3",
+        "chest": "generated/demo-05-amber-maid/voice/chest.mp3",
+        "skirt": "generated/demo-05-amber-maid/voice/skirt.mp3",
+        "ribbon": "generated/demo-05-amber-maid/voice/ribbon.mp3",
+        "stocking_slide": "generated/demo-05-amber-maid/voice/stocking_slide.mp3",
+        "stocking_tear": "generated/demo-05-amber-maid/voice/stocking_tear.mp3",
+        "tsun": "generated/demo-05-amber-maid/voice/tsun.mp3",
+        "shy": "generated/demo-05-amber-maid/voice/shy.mp3",
+        "smug": "generated/demo-05-amber-maid/voice/smug.mp3"
+      },
+      "skeleton": {
+        "legSplitX": 0.5156,
+        "bones": [
+          {
+            "id": "root",
+            "parent": null,
+            "x": 0.5008,
+            "y": 0.9588,
+            "tx": 0.5307,
+            "ty": 0.455
+          },
+          {
+            "id": "pelvis",
+            "parent": "root",
+            "x": 0.5307,
+            "y": 0.455,
+            "tx": 0.5181,
+            "ty": 0.365
+          },
+          {
+            "id": "spine",
+            "parent": "pelvis",
+            "x": 0.5181,
+            "y": 0.365,
+            "tx": 0.5158,
+            "ty": 0.282
+          },
+          {
+            "id": "chest",
+            "parent": "spine",
+            "x": 0.5158,
+            "y": 0.282,
+            "tx": 0.5055,
+            "ty": 0.1992
+          },
+          {
+            "id": "neck",
+            "parent": "chest",
+            "x": 0.5055,
+            "y": 0.1992,
+            "tx": 0.518,
+            "ty": 0.133
+          },
+          {
+            "id": "head",
+            "parent": "neck",
+            "x": 0.518,
+            "y": 0.133,
+            "tx": 0.518,
+            "ty": 0.048
+          },
+          {
+            "id": "l_upper_arm",
+            "parent": "chest",
+            "x": 0.416,
+            "y": 0.228,
+            "tx": 0.434,
+            "ty": 0.354
+          },
+          {
+            "id": "l_forearm",
+            "parent": "l_upper_arm",
+            "x": 0.434,
+            "y": 0.354,
+            "tx": 0.58,
+            "ty": 0.365
+          },
+          {
+            "id": "l_hand",
+            "parent": "l_forearm",
+            "x": 0.58,
+            "y": 0.365,
+            "tx": 0.656,
+            "ty": 0.382
+          },
+          {
+            "id": "r_upper_arm",
+            "parent": "chest",
+            "x": 0.584,
+            "y": 0.228,
+            "tx": 0.618,
+            "ty": 0.352
+          },
+          {
+            "id": "r_forearm",
+            "parent": "r_upper_arm",
+            "x": 0.618,
+            "y": 0.352,
+            "tx": 0.684,
+            "ty": 0.456
+          },
+          {
+            "id": "r_hand",
+            "parent": "r_forearm",
+            "x": 0.684,
+            "y": 0.456,
+            "tx": 0.712,
+            "ty": 0.514
+          },
+          {
+            "id": "l_thigh",
+            "parent": "pelvis",
+            "x": 0.4613,
+            "y": 0.475,
+            "tx": 0.4333,
+            "ty": 0.662
+          },
+          {
+            "id": "l_calf",
+            "parent": "l_thigh",
+            "x": 0.4333,
+            "y": 0.662,
+            "tx": 0.374,
+            "ty": 0.9108
+          },
+          {
+            "id": "l_foot",
+            "parent": "l_calf",
+            "x": 0.374,
+            "y": 0.9108,
+            "tx": 0.3724,
+            "ty": 0.9588
+          },
+          {
+            "id": "r_thigh",
+            "parent": "pelvis",
+            "x": 0.6001,
+            "y": 0.475,
+            "tx": 0.6162,
+            "ty": 0.662
+          },
+          {
+            "id": "r_calf",
+            "parent": "r_thigh",
+            "x": 0.6162,
+            "y": 0.662,
+            "tx": 0.6292,
+            "ty": 0.8902
+          },
+          {
+            "id": "r_foot",
+            "parent": "r_calf",
+            "x": 0.6292,
+            "y": 0.8902,
+            "tx": 0.6292,
+            "ty": 0.9362
+          }
+        ]
+      },
+      "cinemaVideoUrl": "generated/demo-05-amber-maid/cinema_intro.mp4",
+      "sceneBackgroundTwilightUrl": "/generated/demo-05-amber-maid/scene_bg_twilight.webp"
+    },
+    {
+      "id": "demo-04-maid-atelier",
+      "name": "塞拉菲娜 · 夜蔷薇女仆长",
+      "subtitle": "3/4回眸 16层原生RGBA · 可撕20D透肉黑丝 · 月光烛火双色布光",
+      "sourceImageUrl": "generated/demo-04-maid-atelier/src_img.webp",
+      "sceneBackgroundUrl": "generated/demo-04-maid-atelier/scene_bg.webp",
+      "story": {
+        "title": "塞拉菲娜 · 冯 · 诺克提斯",
+        "englishTitle": "SERAPHINA · CHIEF MAID OF THE NOCTURNE SALON",
+        "era": "维多利亚末年 · 午夜零时",
+        "setting": "雾都钟楼顶层 · 夜蔷薇月光茶室",
+        "quote": "午夜钟声刚过，大吉岭红茶已备好。今晚想先听哪一段旧闻，阁下？",
+        "bio": "执掌夜蔷薇月光茶室一切礼仪与怀表时刻的首席女仆长。微侧回眸间银紫长发映着玫瑰彩窗的冷月，丝绒束腰与蕾丝围裙间藏着一缕暖烛红茶香。她习惯以清冷从容的礼节示人，却总在深夜被阁下轻抚发顶、扯动裙摆，或指尖不经意划破黑丝时悄然红透耳尖。",
+        "traits": [
+          "3/4微侧回眸 · S曲线构图",
+          "实时WebGL2可撕20D透肉黑丝",
+          "月光×烛火双色影院布光",
+          "银紫长发 · 右眼泪痣"
+        ],
+        "lightingNote": "左上玫瑰彩窗冷银蓝月光轮廓光 + 右侧古董黄铜烛台暖香槟主光 + 肤色桃珊瑚次表面散射",
+        "craftNote": "16层物理前后遮挡架构（0.0px无缝下颌颈线/实时可撕抽丝黑丝/前景双搭扣漆皮鞋/自动解扣吊袜带/无折皱单调掀裙/1K精细眼部）"
+      },
+      "width": 1024,
+      "height": 1536,
+      "createdAt": "2026-12-10T09:50:03.000Z",
+      "stats": {
+        "totalLayers": 16,
+        "apiCalls": 8,
+        "model": "gemini-4-neon + gemini-nano-banana-3",
+        "resolution": "2K+1K"
+      },
+      "skinColor": [
+        253,
+        230,
+        216
+      ],
+      "landmarks": {
+        "headCenter": {
+          "x": 0.4904,
+          "y": 0.1297
+        },
+        "headRadius": {
+          "rx": 0.0828,
+          "ry": 0.0674
+        },
+        "neckPivot": {
+          "x": 0.4888,
+          "y": 0.1966
+        },
+        "leftEye": {
+          "x": 0.4653,
+          "y": 0.1434,
+          "rx": 0.022,
+          "ry": 0.0104
+        },
+        "rightEye": {
+          "x": 0.5283,
+          "y": 0.1516,
+          "rx": 0.022,
+          "ry": 0.0104
+        },
+        "leftBrow": {
+          "x": 0.4673,
+          "y": 0.1248,
+          "w": 0.0404
+        },
+        "rightBrow": {
+          "x": 0.5366,
+          "y": 0.1335,
+          "w": 0.0366
+        },
+        "mouth": {
+          "x": 0.4922,
+          "y": 0.1783,
+          "rx": 0.0132,
+          "ry": 0.005
+        },
+        "leftCheek": {
+          "x": 0.4586,
+          "y": 0.1585,
+          "r": 0.0154
+        },
+        "rightCheek": {
+          "x": 0.5289,
+          "y": 0.1662,
+          "r": 0.0144
+        },
+        "chestCenter": {
+          "x": 0.5231,
+          "y": 0.2865,
+          "r": 0.0433
+        },
+        "hairRoots": [
+          {
+            "layerId": "hair_tail_l",
+            "stiffness": 0.35,
+            "tipX": 0.2199,
+            "tipY": 0.3491,
+            "x": 0.4028,
+            "y": 0.1374
+          },
+          {
+            "layerId": "hair_tail_r",
+            "stiffness": 0.35,
+            "tipX": 0.6626,
+            "tipY": 0.3635,
+            "x": 0.5664,
+            "y": 0.1614
+          },
+          {
+            "layerId": "front_hair",
+            "stiffness": 0.65,
+            "tipX": 0.499,
+            "tipY": 0.1422,
+            "x": 0.5038,
+            "y": 0.0652
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "back_hair",
+          "label": "后发 · 银紫长发",
+          "catchlightTag": "back hair",
+          "role": "back_hair",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/01_back_hair.webp",
+          "zIndex": 0,
+          "zDepth": -0.6,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.4968,
+            "y": 0.1075
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9188,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.2969,
+              0.0508,
+              0.3945,
+              0.3516
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_l",
+          "label": "左侧月光垂缕",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_l",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/02_hair_tail_l.webp",
+          "zIndex": 1,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.4028,
+            "y": 0.1374
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9658,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1816,
+              0.0592,
+              0.2852,
+              0.3327
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_r",
+          "label": "右侧烛光垂缕",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_r",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/03_hair_tail_r.webp",
+          "zIndex": 2,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.5664,
+            "y": 0.1614
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.985,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4941,
+              0.0671,
+              0.1982,
+              0.3132
+            ]
+          }
+        },
+        {
+          "id": "back_ribbon",
+          "label": "后腰象牙缎带蝴蝶结",
+          "catchlightTag": "back ribbon",
+          "role": "back_ribbon",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/04_back_ribbon.webp",
+          "zIndex": 3,
+          "zDepth": -0.15,
+          "gridCols": 22,
+          "gridRows": 26,
+          "pivot": {
+            "x": 0.4609,
+            "y": 0.3431
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9558,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.209,
+              0.3431,
+              0.5039,
+              0.3353
+            ]
+          }
+        },
+        {
+          "id": "body",
+          "label": "素体 · 3/4丝绒束腰/安全裤/光腿",
+          "catchlightTag": "topwear",
+          "role": "body",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/05_body.webp",
+          "zIndex": 4,
+          "zDepth": 0.1,
+          "gridCols": 32,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4968,
+            "y": 0.9596
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.8344,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1797,
+              0.1562,
+              0.5605,
+              0.804
+            ]
+          }
+        },
+        {
+          "id": "stocking_l",
+          "label": "左侧20D可撕透肉黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-l",
+          "role": "stocking_l",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/06_stocking_l.webp",
+          "zIndex": 5,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.3393,
+            "y": 0.7476
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9745,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.2158,
+              0.5827,
+              0.2471,
+              0.3665
+            ]
+          },
+          "tornImageUrl": "generated/demo-04-maid-atelier/optimized/06_stocking_l_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.3786,
+              "v": 0.6326,
+              "r": 0.044
+            },
+            {
+              "u": 0.3868,
+              "v": 0.68,
+              "r": 0.0453
+            },
+            {
+              "u": 0.3035,
+              "v": 0.7395,
+              "r": 0.0523
+            }
+          ]
+        },
+        {
+          "id": "stocking_r",
+          "label": "右侧20D可撕透肉黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-r",
+          "role": "stocking_r",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/07_stocking_r.webp",
+          "zIndex": 6,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5454,
+            "y": 0.7572
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9766,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4805,
+              0.5931,
+              0.1299,
+              0.3646
+            ]
+          },
+          "tornImageUrl": "generated/demo-04-maid-atelier/optimized/07_stocking_r_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.5693,
+              "v": 0.6494,
+              "r": 0.044
+            },
+            {
+              "u": 0.5383,
+              "v": 0.6813,
+              "r": 0.044
+            },
+            {
+              "u": 0.5581,
+              "v": 0.7592,
+              "r": 0.044
+            }
+          ]
+        },
+        {
+          "id": "garter_l",
+          "label": "左侧金扣吊袜带 · 动态解扣",
+          "catchlightTag": "garter-l",
+          "role": "garter_l",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/08_garter_l.webp",
+          "zIndex": 7,
+          "zDepth": 0.19,
+          "gridCols": 14,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.4316,
+            "y": 0.5026
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9987,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4082,
+              0.5026,
+              0.0469,
+              0.1035
+            ]
+          }
+        },
+        {
+          "id": "garter_r",
+          "label": "右侧金扣吊袜带 · 动态解扣",
+          "catchlightTag": "garter-r",
+          "role": "garter_r",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/09_garter_r.webp",
+          "zIndex": 8,
+          "zDepth": 0.19,
+          "gridCols": 14,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.5816,
+            "y": 0.513
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9988,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5635,
+              0.513,
+              0.0361,
+              0.1029
+            ]
+          }
+        },
+        {
+          "id": "shoes_front",
+          "label": "漆皮双搭扣高跟鞋 · 前景遮罩",
+          "catchlightTag": "shoes-front",
+          "role": "shoes_front",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/10_shoes_front.webp",
+          "zIndex": 9,
+          "zDepth": 0.22,
+          "gridCols": 22,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.3823,
+            "y": 0.9596
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9927,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.2158,
+              0.8353,
+              0.333,
+              0.125
+            ]
+          }
+        },
+        {
+          "id": "skirt",
+          "label": "维多利亚丝绒裙与蕾丝围裙",
+          "catchlightTag": "skirt",
+          "role": "skirt",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/11_skirt.webp",
+          "zIndex": 10,
+          "zDepth": 0.26,
+          "gridCols": 38,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.4722,
+            "y": 0.3994
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9145,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1758,
+              0.3464,
+              0.5928,
+              0.2409
+            ]
+          }
+        },
+        {
+          "id": "hands_front",
+          "label": "优雅提裙前臂与蕾丝袖口 · 前景",
+          "catchlightTag": "hands-front",
+          "role": "hands_front",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/12_hands_front.webp",
+          "zIndex": 11,
+          "zDepth": 0.34,
+          "gridCols": 24,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.2539,
+            "y": 0.4317
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9951,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1797,
+              0.3809,
+              0.1484,
+              0.1016
+            ]
+          }
+        },
+        {
+          "id": "face",
+          "label": "脸部 · 紫金棱镜眸/右眼泪痣",
+          "catchlightTag": "face",
+          "role": "face",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/13_face.webp",
+          "zIndex": 12,
+          "zDepth": 0.92,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4968,
+            "y": 0.1966
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9883,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4072,
+              0.0872,
+              0.1562,
+              0.1107
+            ]
+          }
+        },
+        {
+          "id": "irides",
+          "label": "双瞳 · 视线与果冻微颤",
+          "catchlightTag": "irides-l",
+          "role": "accessory",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/14_irides.webp",
+          "zIndex": 13,
+          "zDepth": 1,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4968,
+            "y": 0.1475
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9996,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4551,
+              0.138,
+              0.083,
+              0.0195
+            ]
+          }
+        },
+        {
+          "id": "front_hair",
+          "label": "前发 · 蕾丝发带与空气刘海",
+          "catchlightTag": "front hair",
+          "role": "front_hair",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/15_front_hair.webp",
+          "zIndex": 14,
+          "zDepth": 1.1,
+          "gridCols": 28,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.4968,
+            "y": 0.0925
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9739,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3271,
+              0.0397,
+              0.2744,
+              0.2669
+            ]
+          }
+        },
+        {
+          "id": "face_closed_eyes",
+          "label": "闭眼表情层 (NB3 · 保留泪痣)",
+          "catchlightTag": "face-closed",
+          "role": "accessory",
+          "imageUrl": "generated/demo-04-maid-atelier/optimized/16_face_closed_eyes.webp",
+          "zIndex": 15,
+          "zDepth": 0.93,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4968,
+            "y": 0.1966
+          },
+          "visible": false,
+          "alphaStats": {
+            "transparentRatio": 0.9883,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4072,
+              0.0872,
+              0.1562,
+              0.1107
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-06-silver-heiress",
+      "name": "克洛伊 · 银月绯夜伯爵夫人",
+      "subtitle": "Anima 瓷肌零油光 · 银白长发黑玫瑰 · 黑金绯红高定曳尾礼服 + 手绘撕丝",
+      "sourceImageUrl": "generated/demo-06-silver-heiress/src_img.webp",
+      "sceneBackgroundUrl": "generated/demo-06-silver-heiress/scene_bg.webp",
+      "story": {
+        "title": "克洛伊 · 冯 · 斯卡莱特",
+        "englishTitle": "CHLOE VON SCARLET · COUNTESS OF THE CRIMSON SALON",
+        "era": "绯月纪元 · 午夜暴雨",
+        "setting": "黑曜石古堡顶层 · 绯夜玫瑰红酒沙龙",
+        "quote": "哼……这杯 1898 年的波尔多可比阁下的借口珍贵多了。再凑近半步，我可不保证酒杯还稳着。",
+        "bio": "掌管黑曜石古堡午夜酒廊的高冷伯爵夫人。如冷月倾泻的银白长直发别着黑丝绒玫瑰与金星发簪，半眯银绯狐狸眼与右眼泪痣写满居高临下的傲慢与疏离。一身黑金暗纹绯红高定束腰礼服曳着绯红暗金拖尾，指尖轻晃红酒杯，唯有被触碰颈环与金蕾丝黑丝时才会悄悄泛起绯红。",
+        "traits": [
+          "Anima 瓷感哑光肌 · 零油光高级冷艳",
+          "银白流瀑长发 · 黑玫瑰金星发簪",
+          "黑金绯红不对称拖尾礼服 + 红酒杯",
+          "16层物理序 + 金蕾丝口手绘可撕20D黑丝"
+        ],
+        "lightingNote": "双引擎解耦融合：Anima Aesthetic v1.1 日系瓷白高冷人像 × Krea 2 16:9 血月暴雨黑曜石红酒沙龙",
+        "craftNote": "Anima v1.1 + RMBG-2.0 -> Neon 锚点 -> NB3 16层圆顶防露边颈柱+手绘可撕黑丝 -> WebGL2 60 FPS"
+      },
+      "width": 1024,
+      "height": 1536,
+      "createdAt": "2026-12-10T15:37:20.000Z",
+      "stats": {
+        "totalLayers": 14,
+        "apiCalls": 8,
+        "model": "Anima Aesthetic v1.1 (Porcelain) + Krea 2 Scene + Neon + NB3",
+        "resolution": "2K+1K"
+      },
+      "skinColor": [
+        253,
+        234,
+        228
+      ],
+      "landmarks": {
+        "headCenter": {
+          "x": 0.515,
+          "y": 0.115
+        },
+        "headRadius": {
+          "rx": 0.068,
+          "ry": 0.065
+        },
+        "neckPivot": {
+          "x": 0.5127,
+          "y": 0.1745
+        },
+        "leftEye": {
+          "x": 0.4909,
+          "y": 0.1275,
+          "rx": 0.019,
+          "ry": 0.008
+        },
+        "rightEye": {
+          "x": 0.5442,
+          "y": 0.1327,
+          "rx": 0.019,
+          "ry": 0.008
+        },
+        "leftBrow": {
+          "w": 0.036,
+          "x": 0.487,
+          "y": 0.116
+        },
+        "rightBrow": {
+          "w": 0.034,
+          "x": 0.552,
+          "y": 0.12
+        },
+        "mouth": {
+          "x": 0.5142,
+          "y": 0.1587,
+          "rx": 0.0127,
+          "ry": 0.005
+        },
+        "leftCheek": {
+          "r": 0.015,
+          "x": 0.48,
+          "y": 0.143
+        },
+        "rightCheek": {
+          "r": 0.015,
+          "x": 0.548,
+          "y": 0.146
+        },
+        "chestCenter": {
+          "r": 0.048,
+          "x": 0.532,
+          "y": 0.275
+        },
+        "hairRoots": [
+          {
+            "layerId": "hair_tail_l",
+            "stiffness": 0.4,
+            "tipX": 0.24,
+            "tipY": 0.54,
+            "x": 0.435,
+            "y": 0.13
+          },
+          {
+            "layerId": "hair_tail_r",
+            "stiffness": 0.4,
+            "tipX": 0.76,
+            "tipY": 0.53,
+            "x": 0.585,
+            "y": 0.14
+          },
+          {
+            "layerId": "front_hair",
+            "stiffness": 0.7,
+            "tipX": 0.53,
+            "tipY": 0.145,
+            "x": 0.515,
+            "y": 0.055
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "back_hair",
+          "label": "后发 · 银白流瀑直发",
+          "catchlightTag": "back hair",
+          "role": "back_hair",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/01_back_hair.webp",
+          "zIndex": 0,
+          "zDepth": -0.6,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.0901
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.875,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.2979,
+              0.0521,
+              0.4316,
+              0.5241
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_l",
+          "label": "左侧银月披肩发翼",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_l",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/02_hair_tail_l.webp",
+          "zIndex": 1,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.435,
+            "y": 0.13
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9563,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1934,
+              0.11,
+              0.2812,
+              0.4831
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_r",
+          "label": "右侧银月披肩发翼",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_r",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/03_hair_tail_r.webp",
+          "zIndex": 2,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.585,
+            "y": 0.14
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.973,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5225,
+              0.1211,
+              0.2695,
+              0.4583
+            ]
+          }
+        },
+        {
+          "id": "back_ribbon",
+          "label": "绯红暗金不对称曳地长拖尾",
+          "catchlightTag": "back ribbon",
+          "role": "back_ribbon",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/04_back_ribbon.webp",
+          "zIndex": 3,
+          "zDepth": -0.15,
+          "gridCols": 22,
+          "gridRows": 26,
+          "pivot": {
+            "x": 0.5917,
+            "y": 0.3743
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9281,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4277,
+              0.3743,
+              0.3281,
+              0.4805
+            ]
+          }
+        },
+        {
+          "id": "body",
+          "label": "素体 · 黑金酒红高定束腰/瓷白光腿",
+          "catchlightTag": "topwear",
+          "role": "body",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/05_body.webp",
+          "zIndex": 4,
+          "zDepth": 0.1,
+          "gridCols": 32,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.9583
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.8672,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3281,
+              0.1432,
+              0.4785,
+              0.8158
+            ]
+          }
+        },
+        {
+          "id": "stocking_l",
+          "label": "左侧金蕾丝20D可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-l",
+          "role": "stocking_l",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/06_stocking_l.webp",
+          "zIndex": 5,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.4703,
+            "y": 0.708
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9762,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4141,
+              0.5091,
+              0.1123,
+              0.4421
+            ]
+          },
+          "tornImageUrl": "generated/demo-06-silver-heiress/optimized/06_stocking_l_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.4513,
+              "v": 0.5767,
+              "r": 0.044
+            },
+            {
+              "u": 0.4956,
+              "v": 0.65,
+              "r": 0.0479
+            }
+          ]
+        },
+        {
+          "id": "stocking_r",
+          "label": "右侧金蕾丝20D可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-r",
+          "role": "stocking_r",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/07_stocking_r.webp",
+          "zIndex": 6,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5703,
+            "y": 0.7074
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9757,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5117,
+              0.5026,
+              0.1172,
+              0.4551
+            ]
+          },
+          "tornImageUrl": "generated/demo-06-silver-heiress/optimized/07_stocking_r_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.5783,
+              "v": 0.5792,
+              "r": 0.0475
+            },
+            {
+              "u": 0.5593,
+              "v": 0.7097,
+              "r": 0.0497
+            }
+          ]
+        },
+        {
+          "id": "shoes_front",
+          "label": "黑金雕花细跟高跟鞋 · 前景遮罩",
+          "catchlightTag": "shoes-front",
+          "role": "shoes_front",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/10_shoes_front.webp",
+          "zIndex": 7,
+          "zDepth": 0.22,
+          "gridCols": 22,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.5249,
+            "y": 0.9583
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9974,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4912,
+              0.8379,
+              0.0674,
+              0.1211
+            ]
+          }
+        },
+        {
+          "id": "skirt",
+          "label": "黑金暗纹侧腰荷叶裙摆",
+          "catchlightTag": "skirt",
+          "role": "skirt",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/11_skirt.webp",
+          "zIndex": 8,
+          "zDepth": 0.26,
+          "gridCols": 38,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.6489,
+            "y": 0.4024
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9897,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5527,
+              0.3763,
+              0.1924,
+              0.1185
+            ]
+          }
+        },
+        {
+          "id": "hands_front",
+          "label": "红酒高脚杯与黑蕾丝腕饰双手 · 前景",
+          "catchlightTag": "hands-front",
+          "role": "hands_front",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/12_hands_front.webp",
+          "zIndex": 9,
+          "zDepth": 0.34,
+          "gridCols": 24,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.5747,
+            "y": 0.3271
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.983,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3428,
+              0.2461,
+              0.4639,
+              0.1621
+            ]
+          }
+        },
+        {
+          "id": "face",
+          "label": "脸部 · 银绯傲慢狐狸眼/右眼泪痣",
+          "catchlightTag": "face",
+          "role": "face",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/13_face.webp",
+          "zIndex": 10,
+          "zDepth": 0.92,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.1745
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9908,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4385,
+              0.0775,
+              0.1387,
+              0.0983
+            ]
+          }
+        },
+        {
+          "id": "irides",
+          "label": "双瞳 · 银绯棱镜视线与微颤",
+          "catchlightTag": "irides-l",
+          "role": "accessory",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/14_irides.webp",
+          "zIndex": 11,
+          "zDepth": 1,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.1301
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9997,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4824,
+              0.1224,
+              0.0693,
+              0.0156
+            ]
+          }
+        },
+        {
+          "id": "front_hair",
+          "label": "前发 · 黑玫瑰金星发簪与银白刘海",
+          "catchlightTag": "front hair",
+          "role": "front_hair",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/15_front_hair.webp",
+          "zIndex": 12,
+          "zDepth": 1.1,
+          "gridCols": 28,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.0751
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9836,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3809,
+              0.0404,
+              0.2197,
+              0.1667
+            ]
+          }
+        },
+        {
+          "id": "face_closed_eyes",
+          "label": "闭眼表情层 (NB3 · 保留泪痣)",
+          "catchlightTag": "face-closed",
+          "role": "accessory",
+          "imageUrl": "generated/demo-06-silver-heiress/optimized/16_face_closed_eyes.webp",
+          "zIndex": 13,
+          "zDepth": 0.93,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.1745
+          },
+          "visible": false,
+          "alphaStats": {
+            "transparentRatio": 0.9908,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4385,
+              0.0775,
+              0.1387,
+              0.0983
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-07-cat-maid",
+      "name": "露娜 · 月影猫耳蕾丝女仆长",
+      "subtitle": "Anima 瓷感颜巅 · 黑金猫耳蕾丝发饰 · 紫金棱镜眸 + 曳地白纱缎带 + 手绘撕丝",
+      "sourceImageUrl": "generated/demo-07-cat-maid/src_img.webp",
+      "sceneBackgroundUrl": "generated/demo-07-cat-maid/scene_bg.webp",
+      "story": {
+        "title": "露娜 · 西尔维娅 · 诺克提斯",
+        "englishTitle": "LUNA · MOONSHADOW CAT-LACE MAID OF THE OBSERVATORY",
+        "era": "维多利亚星夜 · 银月满潮",
+        "setting": "月光蔷薇观星茶室 · 星空露台",
+        "quote": "阁下……猫耳发饰只是茶室的夜礼服规矩，才不是特意戴给你看的。手不许乱碰围裙边。",
+        "bio": "头戴黑金尚蒂伊蕾丝猫耳发饰、身着月光白纱与黑金弯月刺绣束腰的冷艳女仆长。紫金棱镜眸泛着清透琉璃微光，身后垂落两道繁复的半透明白花蕾丝曳地缎带与金色星坠。平时总是轻拢双手端着完美的优雅姿态，却极怕被轻抚猫耳、挑起裙摆或划破黑丝。",
+        "traits": [
+          "Anima 博物馆级瓷白肌 · 黑金猫耳蕾丝",
+          "紫金棱镜宝石眸 · 右眼泪痣",
+          "繁复白纱蕾丝曳地双缎带 + 金星坠物理",
+          "16层物理序 + 尚蒂伊蕾丝口手绘可撕黑丝"
+        ],
+        "lightingNote": "双引擎解耦融合：Anima Aesthetic v1.1 通透瓷白猫耳女仆 × Krea 2 16:9 月光玫瑰窗观星茶室",
+        "craftNote": "Anima v1.1 + RMBG-2.0 -> Neon 锚点 -> NB3 16层圆顶防露边颈柱+手绘可撕黑丝 -> WebGL2 60 FPS"
+      },
+      "width": 1024,
+      "height": 1536,
+      "createdAt": "2026-12-10T15:29:03.000Z",
+      "stats": {
+        "totalLayers": 14,
+        "apiCalls": 8,
+        "model": "Anima Aesthetic v1.1 (Porcelain) + Krea 2 Scene + Neon + NB3",
+        "resolution": "2K+1K"
+      },
+      "skinColor": [
+        252,
+        221,
+        210
+      ],
+      "landmarks": {
+        "headCenter": {
+          "x": 0.513,
+          "y": 0.139
+        },
+        "headRadius": {
+          "rx": 0.075,
+          "ry": 0.061
+        },
+        "neckPivot": {
+          "x": 0.5234,
+          "y": 0.1973
+        },
+        "leftEye": {
+          "x": 0.4767,
+          "y": 0.1578,
+          "rx": 0.0244,
+          "ry": 0.0088
+        },
+        "rightEye": {
+          "x": 0.5438,
+          "y": 0.1475,
+          "rx": 0.0244,
+          "ry": 0.0088
+        },
+        "leftBrow": {
+          "w": 0.036,
+          "x": 0.475,
+          "y": 0.14
+        },
+        "rightBrow": {
+          "w": 0.036,
+          "x": 0.545,
+          "y": 0.132
+        },
+        "mouth": {
+          "x": 0.5215,
+          "y": 0.1808,
+          "rx": 0.0142,
+          "ry": 0.005
+        },
+        "leftCheek": {
+          "r": 0.016,
+          "x": 0.476,
+          "y": 0.171
+        },
+        "rightCheek": {
+          "r": 0.016,
+          "x": 0.552,
+          "y": 0.163
+        },
+        "chestCenter": {
+          "r": 0.045,
+          "x": 0.516,
+          "y": 0.288
+        },
+        "hairRoots": [
+          {
+            "layerId": "hair_tail_l",
+            "stiffness": 0.35,
+            "tipX": 0.14,
+            "tipY": 0.37,
+            "x": 0.425,
+            "y": 0.175
+          },
+          {
+            "layerId": "hair_tail_r",
+            "stiffness": 0.35,
+            "tipX": 0.87,
+            "tipY": 0.355,
+            "x": 0.595,
+            "y": 0.165
+          },
+          {
+            "layerId": "front_hair",
+            "stiffness": 0.75,
+            "tipX": 0.51,
+            "tipY": 0.15,
+            "x": 0.502,
+            "y": 0.082
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "back_hair",
+          "label": "后发 · 银紫星光长发瀑布",
+          "catchlightTag": "back hair",
+          "role": "back_hair",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/01_back_hair.webp",
+          "zIndex": 0,
+          "zDepth": -0.6,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.1126
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9072,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3135,
+              0.0625,
+              0.3916,
+              0.388
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_l",
+          "label": "左侧银紫飞扬长发翼",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_l",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/02_hair_tail_l.webp",
+          "zIndex": 1,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.425,
+            "y": 0.175
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9583,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.0859,
+              0.1276,
+              0.4189,
+              0.362
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_r",
+          "label": "右侧银紫飞扬长发翼",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_r",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/03_hair_tail_r.webp",
+          "zIndex": 2,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.595,
+            "y": 0.165
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9547,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5332,
+              0.069,
+              0.375,
+              0.4349
+            ]
+          }
+        },
+        {
+          "id": "back_ribbon",
+          "label": "巨型白花蕾丝曳地双缎带 · 金星坠",
+          "catchlightTag": "back ribbon",
+          "role": "back_ribbon",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/04_back_ribbon.webp",
+          "zIndex": 3,
+          "zDepth": -0.15,
+          "gridCols": 22,
+          "gridRows": 26,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.349
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.8647,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1895,
+              0.349,
+              0.6416,
+              0.4759
+            ]
+          }
+        },
+        {
+          "id": "body",
+          "label": "素体 · 黑金弯月束腰/安全裤/瓷白光腿",
+          "catchlightTag": "topwear",
+          "role": "body",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/05_body.webp",
+          "zIndex": 4,
+          "zDepth": 0.1,
+          "gridCols": 32,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.9577
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.864,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3037,
+              0.1667,
+              0.4258,
+              0.7917
+            ]
+          }
+        },
+        {
+          "id": "stocking_l",
+          "label": "左侧蕾丝口20D可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-l",
+          "role": "stocking_l",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/06_stocking_l.webp",
+          "zIndex": 5,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.4673,
+            "y": 0.6941
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9705,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4043,
+              0.4785,
+              0.126,
+              0.4792
+            ]
+          },
+          "tornImageUrl": "generated/demo-07-cat-maid/optimized/06_stocking_l_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.4464,
+              "v": 0.5477,
+              "r": 0.0466
+            },
+            {
+              "u": 0.4859,
+              "v": 0.64,
+              "r": 0.044
+            },
+            {
+              "u": 0.4618,
+              "v": 0.7402,
+              "r": 0.044
+            }
+          ]
+        },
+        {
+          "id": "stocking_r",
+          "label": "右侧蕾丝口20D可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-r",
+          "role": "stocking_r",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/07_stocking_r.webp",
+          "zIndex": 6,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5679,
+            "y": 0.685
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9736,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5098,
+              0.4753,
+              0.1162,
+              0.4661
+            ]
+          },
+          "tornImageUrl": "generated/demo-07-cat-maid/optimized/07_stocking_r_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.5805,
+              "v": 0.5387,
+              "r": 0.0484
+            },
+            {
+              "u": 0.5377,
+              "v": 0.6245,
+              "r": 0.0506
+            },
+            {
+              "u": 0.5708,
+              "v": 0.6961,
+              "r": 0.0449
+            }
+          ]
+        },
+        {
+          "id": "shoes_front",
+          "label": "黑金交叉绑带尖头高跟鞋 · 前景遮罩",
+          "catchlightTag": "shoes-front",
+          "role": "shoes_front",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/10_shoes_front.webp",
+          "zIndex": 7,
+          "zDepth": 0.22,
+          "gridCols": 22,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.5176,
+            "y": 0.9577
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9951,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4707,
+              0.8255,
+              0.0938,
+              0.1328
+            ]
+          }
+        },
+        {
+          "id": "skirt",
+          "label": "黑金弯月刺绣短裙与象牙蕾丝围裙",
+          "catchlightTag": "skirt",
+          "role": "skirt",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/11_skirt.webp",
+          "zIndex": 8,
+          "zDepth": 0.26,
+          "gridCols": 38,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5147,
+            "y": 0.3577
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9724,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3418,
+              0.3288,
+              0.3457,
+              0.1315
+            ]
+          }
+        },
+        {
+          "id": "hands_front",
+          "label": "优雅轻拢白纱袖口双手 · 前景不裁切",
+          "catchlightTag": "hands-front",
+          "role": "hands_front",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/12_hands_front.webp",
+          "zIndex": 9,
+          "zDepth": 0.34,
+          "gridCols": 24,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.5171,
+            "y": 0.3829
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9826,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3057,
+              0.3301,
+              0.4229,
+              0.1055
+            ]
+          }
+        },
+        {
+          "id": "face",
+          "label": "脸部 · 紫金棱镜宝石眸/右眼泪痣",
+          "catchlightTag": "face",
+          "role": "face",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/13_face.webp",
+          "zIndex": 10,
+          "zDepth": 0.92,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.1973
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9882,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4375,
+              0.0885,
+              0.1504,
+              0.1107
+            ]
+          }
+        },
+        {
+          "id": "irides",
+          "label": "双瞳 · 紫金星光视线与微颤",
+          "catchlightTag": "irides-l",
+          "role": "accessory",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/14_irides.webp",
+          "zIndex": 11,
+          "zDepth": 1,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.1526
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9996,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4668,
+              0.1419,
+              0.0879,
+              0.0221
+            ]
+          }
+        },
+        {
+          "id": "front_hair",
+          "label": "前发 · 黑金蕾丝猫耳发饰与银紫刘海",
+          "catchlightTag": "front hair",
+          "role": "front_hair",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/15_front_hair.webp",
+          "zIndex": 12,
+          "zDepth": 1.1,
+          "gridCols": 28,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.0976
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9741,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.376,
+              0.041,
+              0.2656,
+              0.2096
+            ]
+          }
+        },
+        {
+          "id": "face_closed_eyes",
+          "label": "闭眼表情层 (NB3 · 保留泪痣)",
+          "catchlightTag": "face-closed",
+          "role": "accessory",
+          "imageUrl": "generated/demo-07-cat-maid/optimized/16_face_closed_eyes.webp",
+          "zIndex": 13,
+          "zDepth": 0.93,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.5103,
+            "y": 0.1973
+          },
+          "visible": false,
+          "alphaStats": {
+            "transparentRatio": 0.9882,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4375,
+              0.0885,
+              0.1504,
+              0.1107
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo-08-crimson-princess",
+      "name": "猩红 · 黑曜石酒廊大小姐",
+      "subtitle": "2K精雕去油瓷肌 · 黑长直绯红挑染 · 宝石红眸傲娇 + 红酒杯 + 独立留缝手绘撕丝",
+      "sourceImageUrl": "generated/demo-08-crimson-princess/src_img.webp",
+      "sceneBackgroundUrl": "generated/demo-08-crimson-princess/scene_bg.webp",
+      "story": {
+        "title": "猩红 · 维奥莱特 · 斯卡莱特",
+        "englishTitle": "SCARLET · OBSIDIAN SALON HEIRESS",
+        "era": "绯月纪元 · 午夜酒会",
+        "setting": "黑曜石古堡顶层 · 绯夜玫瑰红酒沙龙",
+        "quote": "这杯酒我只敬能让我看上眼的人。至于阁下……先把视线从吊袜带上挪开再说？",
+        "bio": "黑长直发丝下藏着炽烈绯红内层挑染的傲娇酒廊千金。宝石般清澈的猩红双眸带着一抹若即若离的狡黠轻笑，一手轻举水晶红酒杯、一手轻提黑红荷叶蓬蓬裙摆，裙缘垂落两缕纤细古董金链与红宝石坠饰。霓虹门禁 6/6 全绿黄金 6.2 头身比，双腿留缝笔直修长。",
+        "traits": [
+          "NoobAI-XL 2K Hires.Fix · 6.2 黄金头身比",
+          "黑长直 + 绯红内挑染 · 猩红宝石眸",
+          "黑红蕾丝露肩蓬蓬裙 + 水晶红酒杯",
+          "16层物理序 + 独立留缝手绘可撕20D黑丝"
+        ],
+        "lightingNote": "双引擎解耦融合：NoobAI-XL 1.1 2K Hires.Fix 黑红瓷感千金 × Krea 2 16:9 血月暴雨黑曜石红酒沙龙",
+        "craftNote": "NoobAI-XL 1.1 (2K) + RMBG-2.0 -> Neon 6/6全绿门禁 -> NB3 16层圆顶颈柱+手绘撕丝 -> WebGL2 60 FPS"
+      },
+      "width": 1024,
+      "height": 1536,
+      "createdAt": "2026-12-10T15:29:14.000Z",
+      "stats": {
+        "totalLayers": 16,
+        "apiCalls": 8,
+        "model": "NoobAI-XL 1.1 (2K Hires.Fix) + Krea 2 Scene + Neon + NB3",
+        "resolution": "2K+1K"
+      },
+      "skinColor": [
+        252,
+        240,
+        234
+      ],
+      "landmarks": {
+        "headCenter": {
+          "x": 0.5,
+          "y": 0.115
+        },
+        "headRadius": {
+          "rx": 0.075,
+          "ry": 0.068
+        },
+        "neckPivot": {
+          "x": 0.4849,
+          "y": 0.1803
+        },
+        "leftEye": {
+          "x": 0.464,
+          "y": 0.1254,
+          "rx": 0.0215,
+          "ry": 0.008
+        },
+        "rightEye": {
+          "x": 0.5332,
+          "y": 0.139,
+          "rx": 0.0215,
+          "ry": 0.008
+        },
+        "leftBrow": {
+          "w": 0.036,
+          "x": 0.47,
+          "y": 0.111
+        },
+        "rightBrow": {
+          "w": 0.036,
+          "x": 0.54,
+          "y": 0.122
+        },
+        "mouth": {
+          "x": 0.4902,
+          "y": 0.1626,
+          "rx": 0.0122,
+          "ry": 0.005
+        },
+        "leftCheek": {
+          "r": 0.016,
+          "x": 0.46,
+          "y": 0.144
+        },
+        "rightCheek": {
+          "r": 0.016,
+          "x": 0.53,
+          "y": 0.153
+        },
+        "chestCenter": {
+          "r": 0.045,
+          "x": 0.488,
+          "y": 0.27
+        },
+        "hairRoots": [
+          {
+            "layerId": "hair_tail_l",
+            "stiffness": 0.35,
+            "tipX": 0.245,
+            "tipY": 0.475,
+            "x": 0.422,
+            "y": 0.145
+          },
+          {
+            "layerId": "hair_tail_r",
+            "stiffness": 0.35,
+            "tipX": 0.765,
+            "tipY": 0.46,
+            "x": 0.578,
+            "y": 0.155
+          },
+          {
+            "layerId": "front_hair",
+            "stiffness": 0.6,
+            "tipX": 0.5,
+            "tipY": 0.135,
+            "x": 0.508,
+            "y": 0.068
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "back_hair",
+          "label": "后发 · 黑长直绯红内挑染瀑布",
+          "catchlightTag": "back hair",
+          "role": "back_hair",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/01_back_hair.webp",
+          "zIndex": 0,
+          "zDepth": -0.6,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.4986,
+            "y": 0.0922
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.892,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.2998,
+              0.041,
+              0.3936,
+              0.4505
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_l",
+          "label": "左侧黑红长发卷缕",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_l",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/02_hair_tail_l.webp",
+          "zIndex": 1,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.422,
+            "y": 0.145
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9753,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1777,
+              0.1172,
+              0.2822,
+              0.3893
+            ]
+          }
+        },
+        {
+          "id": "hair_tail_r",
+          "label": "右侧黑红长发卷缕",
+          "catchlightTag": "side hair",
+          "role": "hair_tail_r",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/03_hair_tail_r.webp",
+          "zIndex": 2,
+          "zDepth": -0.4,
+          "gridCols": 22,
+          "gridRows": 28,
+          "pivot": {
+            "x": 0.578,
+            "y": 0.155
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9636,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5049,
+              0.1243,
+              0.3184,
+              0.3717
+            ]
+          }
+        },
+        {
+          "id": "back_ribbon",
+          "label": "裙缘古董金链与红宝石垂坠",
+          "catchlightTag": "back ribbon",
+          "role": "back_ribbon",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/04_back_ribbon.webp",
+          "zIndex": 3,
+          "zDepth": -0.15,
+          "gridCols": 22,
+          "gridRows": 26,
+          "pivot": {
+            "x": 0.5181,
+            "y": 0.3835
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9968,
+            "minAlpha": 0,
+            "maxAlpha": 254,
+            "bbox": [
+              0.3018,
+              0.3835,
+              0.4326,
+              0.375
+            ]
+          }
+        },
+        {
+          "id": "body",
+          "label": "素体 · 黑蕾丝露肩束腰/安全裤/瓷白光腿",
+          "catchlightTag": "topwear",
+          "role": "body",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/05_body.webp",
+          "zIndex": 4,
+          "zDepth": 0.1,
+          "gridCols": 32,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4986,
+            "y": 0.959
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.8602,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1875,
+              0.1569,
+              0.5439,
+              0.8027
+            ]
+          }
+        },
+        {
+          "id": "stocking_l",
+          "label": "左侧花边20D可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-l",
+          "role": "stocking_l",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/06_stocking_l.webp",
+          "zIndex": 5,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.4043,
+            "y": 0.7178
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9733,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3164,
+              0.5215,
+              0.1758,
+              0.4362
+            ]
+          },
+          "tornImageUrl": "generated/demo-08-crimson-princess/optimized/06_stocking_l_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.4418,
+              "v": 0.582,
+              "r": 0.044
+            },
+            {
+              "u": 0.4582,
+              "v": 0.6462,
+              "r": 0.0488
+            },
+            {
+              "u": 0.3682,
+              "v": 0.7454,
+              "r": 0.0558
+            }
+          ]
+        },
+        {
+          "id": "stocking_r",
+          "label": "右侧花边20D可撕黑丝 · 下拉/横划",
+          "catchlightTag": "stocking-r",
+          "role": "stocking_r",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/07_stocking_r.webp",
+          "zIndex": 6,
+          "zDepth": 0.16,
+          "gridCols": 28,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5537,
+            "y": 0.7174
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9743,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5068,
+              0.5208,
+              0.0938,
+              0.4368
+            ]
+          },
+          "tornImageUrl": "generated/demo-08-crimson-princess/optimized/07_stocking_r_torn.webp",
+          "tearSpots": [
+            {
+              "u": 0.5615,
+              "v": 0.5885,
+              "r": 0.044
+            },
+            {
+              "u": 0.5299,
+              "v": 0.6485,
+              "r": 0.044
+            },
+            {
+              "u": 0.5782,
+              "v": 0.7305,
+              "r": 0.0572
+            }
+          ]
+        },
+        {
+          "id": "garter_l",
+          "label": "左侧黑缎吊袜带 · 动态解扣",
+          "catchlightTag": "garter-l",
+          "role": "garter_l",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/08_garter_l.webp",
+          "zIndex": 7,
+          "zDepth": 0.19,
+          "gridCols": 14,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.4429,
+            "y": 0.4518
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9992,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4336,
+              0.4518,
+              0.0186,
+              0.0742
+            ]
+          }
+        },
+        {
+          "id": "garter_r",
+          "label": "右侧黑缎吊袜带 · 动态解扣",
+          "catchlightTag": "garter-r",
+          "role": "garter_r",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/09_garter_r.webp",
+          "zIndex": 8,
+          "zDepth": 0.19,
+          "gridCols": 14,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.5581,
+            "y": 0.4518
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9992,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5488,
+              0.4518,
+              0.0186,
+              0.0742
+            ]
+          }
+        },
+        {
+          "id": "shoes_front",
+          "label": "黑金一字扣细跟高跟凉鞋 · 前景遮罩",
+          "catchlightTag": "shoes-front",
+          "role": "shoes_front",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/10_shoes_front.webp",
+          "zIndex": 9,
+          "zDepth": 0.22,
+          "gridCols": 22,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.4424,
+            "y": 0.959
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9953,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3164,
+              0.8353,
+              0.252,
+              0.1243
+            ]
+          }
+        },
+        {
+          "id": "skirt",
+          "label": "黑曜石荷叶多层红衬短裙",
+          "catchlightTag": "skirt",
+          "role": "skirt",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/11_skirt.webp",
+          "zIndex": 10,
+          "zDepth": 0.26,
+          "gridCols": 38,
+          "gridRows": 38,
+          "pivot": {
+            "x": 0.5058,
+            "y": 0.3526
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9389,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.2744,
+              0.3112,
+              0.4629,
+              0.1882
+            ]
+          }
+        },
+        {
+          "id": "hands_front",
+          "label": "红酒水晶杯与提裙黑蕾丝双手 · 前景",
+          "catchlightTag": "hands-front",
+          "role": "hands_front",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/12_hands_front.webp",
+          "zIndex": 11,
+          "zDepth": 0.34,
+          "gridCols": 24,
+          "gridRows": 18,
+          "pivot": {
+            "x": 0.4653,
+            "y": 0.2975
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9821,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1875,
+              0.2018,
+              0.5557,
+              0.1914
+            ]
+          }
+        },
+        {
+          "id": "face",
+          "label": "脸部 · 猩红宝石眸/傲娇微挑轻笑",
+          "catchlightTag": "face",
+          "role": "face",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/13_face.webp",
+          "zIndex": 12,
+          "zDepth": 0.92,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4986,
+            "y": 0.1803
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9878,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4238,
+              0.0677,
+              0.1504,
+              0.1139
+            ]
+          }
+        },
+        {
+          "id": "irides",
+          "label": "双瞳 · 绯红结晶视线与微颤",
+          "catchlightTag": "irides-l",
+          "role": "accessory",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/14_irides.webp",
+          "zIndex": 13,
+          "zDepth": 1,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4986,
+            "y": 0.1322
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9995,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4531,
+              0.1178,
+              0.0918,
+              0.0293
+            ]
+          }
+        },
+        {
+          "id": "front_hair",
+          "label": "前发 · 黑玫瑰发饰与黑长直空气刘海",
+          "catchlightTag": "front hair",
+          "role": "front_hair",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/15_front_hair.webp",
+          "zIndex": 14,
+          "zDepth": 1.1,
+          "gridCols": 28,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.4986,
+            "y": 0.0772
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9816,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3936,
+              0.041,
+              0.2539,
+              0.2057
+            ]
+          }
+        },
+        {
+          "id": "face_closed_eyes",
+          "label": "闭眼表情层 (NB3)",
+          "catchlightTag": "face-closed",
+          "role": "accessory",
+          "imageUrl": "generated/demo-08-crimson-princess/optimized/16_face_closed_eyes.webp",
+          "zIndex": 15,
+          "zDepth": 0.93,
+          "gridCols": 44,
+          "gridRows": 42,
+          "pivot": {
+            "x": 0.4986,
+            "y": 0.1803
+          },
+          "visible": false,
+          "alphaStats": {
+            "transparentRatio": 0.9878,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.4238,
+              0.0677,
+              0.1504,
+              0.1139
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

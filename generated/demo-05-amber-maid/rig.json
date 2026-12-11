@@ -1,0 +1,924 @@
+{
+  "id": "demo-05-amber-maid",
+  "name": "绯珀 · 琥珀红茶女仆长",
+  "subtitle": "UR旗舰外骨骼版 · 18骨骼2-Bone IK + 1024px面部图集 + 4手绘表情 + NoobAI琉璃花房 + 1080p大片 + 真人语音",
+  "sourceImageUrl": "/generated/demo-05-amber-maid/src_img.webp",
+  "sceneBackgroundUrl": "/generated/demo-05-amber-maid/scene_bg.webp",
+  "story": {
+    "title": "绯珀 · 艾琳娜 · 克里姆森",
+    "englishTitle": "AMBER · SCARLET-TEA HEAD MAID OF THE GOLDEN SALON",
+    "era": "维多利亚黄昏 · 琥珀红茶时刻",
+    "setting": "落日鎏金 · 维多利亚琉璃茶室",
+    "quote": "哼……茶温刚好 85 度，多一秒就苦了。还不快坐好，一直盯着我看像什么话？",
+    "bio": "掌管黄昏玻璃花房红茶沙龙的傲娇女仆长。炽烈赤铜螺旋卷发在落日琥珀光束下闪耀，半眯琥珀金眸与右眼泪痣写满挑剔与矜持，背后曳地的巨型象牙白双缎带缀着古董黄铜星饰。嘴上永远不饶人，却会在阁下轻抚发带、轻拽星饰缎带或划破 20D 黑丝时从冷淡警戒一路破防至耳尖绯红、口嫌体直。",
+    "traits": [
+      "1.5K 全身 + 1024px 独立面部高密图集",
+      "4 张 2K 画师手绘表情差分 (傲娇/害羞/魅惑/惊讶)",
+      "左右双星饰巨型象牙缎带独立物理与抓拉",
+      "专属落日琥珀沙龙 + 11 句真人配音实时口型"
+    ],
+    "lightingNote": "落日紫金暮光穿透铁艺花窗 + WebGL2 实时发丝轮廓逆光 + 黑曜石镜面地板 60 FPS 倒影 + 前景玫瑰花瓣景深",
+    "craftNote": "NoobAI-XL 1.1 同源 2K 角色与刀锋锐利琉璃茶室 + NB3 18骨骼分臂/1024px面部图集/4手绘表情/手绘撕丝 + Omni 1.2 无缝大片 + Gemini 3.8 TTS"
+  },
+  "width": 1536,
+  "height": 2304,
+  "createdAt": "2026-12-11T06:08:12.000Z",
+  "stats": {
+    "totalLayers": 22,
+    "apiCalls": 14,
+    "model": "NoobAI-XL 1.1 + NB3 22-Layer Spine2D 3-Seg Arms + Cubism 16/16 + Omni 1.2 + TTS",
+    "resolution": "1.5K Body + 1K Face Atlas"
+  },
+  "skinColor": [
+    254,
+    244,
+    239
+  ],
+  "landmarks": {
+    "headCenter": {
+      "x": 0.518,
+      "y": 0.133
+    },
+    "headRadius": {
+      "rx": 0.082,
+      "ry": 0.066
+    },
+    "neckPivot": {
+      "x": 0.5055,
+      "y": 0.1992
+    },
+    "leftEye": {
+      "x": 0.4821,
+      "y": 0.1432,
+      "rx": 0.028,
+      "ry": 0.008
+    },
+    "rightEye": {
+      "x": 0.5514,
+      "y": 0.1571,
+      "rx": 0.028,
+      "ry": 0.008
+    },
+    "leftBrow": {
+      "w": 0.044,
+      "x": 0.488,
+      "y": 0.128
+    },
+    "rightBrow": {
+      "w": 0.038,
+      "x": 0.562,
+      "y": 0.141
+    },
+    "mouth": {
+      "x": 0.5111,
+      "y": 0.1805,
+      "rx": 0.0088,
+      "ry": 0.005
+    },
+    "leftCheek": {
+      "r": 0.016,
+      "x": 0.476,
+      "y": 0.163
+    },
+    "rightCheek": {
+      "r": 0.015,
+      "x": 0.555,
+      "y": 0.175
+    },
+    "chestCenter": {
+      "r": 0.048,
+      "x": 0.525,
+      "y": 0.292
+    },
+    "hairRoots": [
+      {
+        "layerId": "hair_tail_l",
+        "stiffness": 0.35,
+        "tipX": 0.345,
+        "tipY": 0.395,
+        "x": 0.432,
+        "y": 0.165
+      },
+      {
+        "layerId": "hair_tail_r",
+        "stiffness": 0.35,
+        "tipX": 0.695,
+        "tipY": 0.388,
+        "x": 0.592,
+        "y": 0.175
+      },
+      {
+        "layerId": "front_hair",
+        "stiffness": 0.65,
+        "tipX": 0.522,
+        "tipY": 0.155,
+        "x": 0.528,
+        "y": 0.068
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "back_hair",
+      "label": "后发 · 赤铜卷发瀑布",
+      "catchlightTag": "back hair",
+      "role": "back_hair",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/01_back_hair.webp",
+      "zIndex": 0,
+      "zDepth": -0.6,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.5167,
+        "y": 0.1101
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9132,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3138,
+          0.0599,
+          0.4134,
+          0.3559
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_l",
+      "label": "左侧赤铜螺旋垂卷",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/02_hair_tail_l.webp",
+      "zIndex": 1,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.432,
+        "y": 0.165
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9799,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3138,
+          0.0655,
+          0.1888,
+          0.3338
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_r",
+      "label": "右侧赤铜螺旋垂卷",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/03_hair_tail_r.webp",
+      "zIndex": 2,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.592,
+        "y": 0.175
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9852,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5208,
+          0.1541,
+          0.2064,
+          0.2422
+        ]
+      }
+    },
+    {
+      "id": "back_ribbon_l",
+      "label": "左后腰巨型象牙缎带 · 黄铜星饰",
+      "catchlightTag": "back ribbon left",
+      "role": "back_ribbon_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/04a_back_ribbon_l.webp",
+      "zIndex": 3,
+      "zDepth": -0.15,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.485,
+        "y": 0.345
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9562,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.1875,
+          0.3338,
+          0.3359,
+          0.4918
+        ]
+      }
+    },
+    {
+      "id": "back_ribbon_r",
+      "label": "右后腰巨型象牙缎带 · 黄铜星饰",
+      "catchlightTag": "back ribbon right",
+      "role": "back_ribbon_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/04b_back_ribbon_r.webp",
+      "zIndex": 4,
+      "zDepth": -0.15,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.545,
+        "y": 0.345
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9653,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5072,
+          0.3299,
+          0.3066,
+          0.4714
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "label": "素体 · 无袖束腰/安全裤/瓷白光腿(外骨骼)",
+      "catchlightTag": "topwear",
+      "role": "body",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/05_body.webp",
+      "zIndex": 5,
+      "zDepth": 0.1,
+      "gridCols": 36,
+      "gridRows": 48,
+      "pivot": {
+        "x": 0.5167,
+        "y": 0.9588
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.8808,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3372,
+          0.1719,
+          0.3652,
+          0.7873
+        ]
+      }
+    },
+    {
+      "id": "stocking_l",
+      "label": "左侧20D手绘可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-l",
+      "role": "stocking_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/06_stocking_l.webp",
+      "zIndex": 6,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.4264,
+        "y": 0.7306
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9757,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3379,
+          0.5447,
+          0.1771,
+          0.4132
+        ]
+      },
+      "tornImageUrl": "/generated/demo-05-amber-maid/optimized/06_stocking_l_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.4545,
+          "v": 0.596,
+          "r": 0.044
+        },
+        {
+          "u": 0.4475,
+          "v": 0.6484,
+          "r": 0.0481
+        }
+      ]
+    },
+    {
+      "id": "stocking_r",
+      "label": "右侧20D手绘可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-r",
+      "role": "stocking_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/07_stocking_r.webp",
+      "zIndex": 7,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.6335,
+        "y": 0.7244
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9784,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5651,
+          0.5516,
+          0.1367,
+          0.3841
+        ]
+      },
+      "tornImageUrl": "/generated/demo-05-amber-maid/optimized/07_stocking_r_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.6244,
+          "v": 0.6009,
+          "r": 0.044
+        },
+        {
+          "u": 0.6079,
+          "v": 0.6555,
+          "r": 0.0513
+        },
+        {
+          "u": 0.6459,
+          "v": 0.7259,
+          "r": 0.0533
+        }
+      ]
+    },
+    {
+      "id": "garter_l",
+      "label": "左侧银菱扣吊袜带 · 动态解扣",
+      "catchlightTag": "garter-l",
+      "role": "garter_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/08_garter_l.webp",
+      "zIndex": 8,
+      "zDepth": 0.19,
+      "gridCols": 14,
+      "gridRows": 24,
+      "pivot": {
+        "x": 0.47,
+        "y": 0.474
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9991,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4609,
+          0.474,
+          0.0182,
+          0.0924
+        ]
+      }
+    },
+    {
+      "id": "garter_r",
+      "label": "右侧银菱扣吊袜带 · 动态解扣",
+      "catchlightTag": "garter-r",
+      "role": "garter_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/09_garter_r.webp",
+      "zIndex": 9,
+      "zDepth": 0.19,
+      "gridCols": 14,
+      "gridRows": 24,
+      "pivot": {
+        "x": 0.6275,
+        "y": 0.4753
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9992,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.6191,
+          0.4753,
+          0.0169,
+          0.0946
+        ]
+      }
+    },
+    {
+      "id": "shoes_front",
+      "label": "黑蕾丝绑带细跟高跟鞋 · 前景遮罩",
+      "catchlightTag": "shoes-front",
+      "role": "shoes_front",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/10_shoes_front.webp",
+      "zIndex": 10,
+      "zDepth": 0.22,
+      "gridCols": 22,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.5198,
+        "y": 0.9588
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9891,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3372,
+          0.8351,
+          0.3652,
+          0.1241
+        ]
+      }
+    },
+    {
+      "id": "skirt",
+      "label": "维多利亚黑纱裙与刺绣白蕾丝围裙",
+      "catchlightTag": "skirt",
+      "role": "skirt",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/11_skirt.webp",
+      "zIndex": 11,
+      "zDepth": 0.26,
+      "gridCols": 38,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.5381,
+        "y": 0.382
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9442,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3229,
+          0.3403,
+          0.4303,
+          0.1897
+        ]
+      }
+    },
+    {
+      "id": "arm_upper_r",
+      "label": "右上臂直筒袖 · Spine2D 刚性段骨",
+      "catchlightTag": "right upper arm",
+      "role": "arm_upper_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/12b1_upper_r.webp",
+      "zIndex": 12,
+      "zDepth": 0.26,
+      "gridCols": 24,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.584,
+        "y": 0.228
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9936,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5579,
+          0.2166,
+          0.0814,
+          0.1523
+        ]
+      }
+    },
+    {
+      "id": "arm_forearm_r",
+      "label": "右前臂与蕾丝袖口 · 圆头肘关节",
+      "catchlightTag": "right forearm",
+      "role": "arm_forearm_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/12b2_forearm_r.webp",
+      "zIndex": 13,
+      "zDepth": 0.28,
+      "gridCols": 24,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.618,
+        "y": 0.352
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9923,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5931,
+          0.3338,
+          0.138,
+          0.1884
+        ]
+      }
+    },
+    {
+      "id": "arm_puff_r",
+      "label": "右肩独立泡泡袖 · 35% 缓动肩帽",
+      "catchlightTag": "right puff sleeve",
+      "role": "arm_puff_r",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/12b3_puff_r.webp",
+      "zIndex": 14,
+      "zDepth": 0.30,
+      "gridCols": 24,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.584,
+        "y": 0.228
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9952,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5573,
+          0.2127,
+          0.1016,
+          0.1011
+        ]
+      }
+    },
+    {
+      "id": "arm_upper_l",
+      "label": "左上臂直筒袖 · Spine2D 刚性段骨",
+      "catchlightTag": "left upper arm",
+      "role": "arm_upper_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/12a1_upper_l.webp",
+      "zIndex": 15,
+      "zDepth": 0.31,
+      "gridCols": 24,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.416,
+        "y": 0.228
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9929,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3848,
+          0.2309,
+          0.0892,
+          0.1424
+        ]
+      }
+    },
+    {
+      "id": "arm_forearm_l",
+      "label": "左前臂与白蕾丝袖口 · 圆头肘关节",
+      "catchlightTag": "left forearm",
+      "role": "arm_forearm_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/12a2_forearm_l.webp",
+      "zIndex": 16,
+      "zDepth": 0.33,
+      "gridCols": 24,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.434,
+        "y": 0.354
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9905,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4186,
+          0.3268,
+          0.2572,
+          0.0799
+        ]
+      }
+    },
+    {
+      "id": "arm_puff_l",
+      "label": "左肩独立泡泡袖 · 35% 缓动肩帽",
+      "catchlightTag": "left puff sleeve",
+      "role": "arm_puff_l",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/12a3_puff_l.webp",
+      "zIndex": 17,
+      "zDepth": 0.35,
+      "gridCols": 24,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.416,
+        "y": 0.228
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9933,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3581,
+          0.2148,
+          0.0931,
+          0.1037
+        ]
+      }
+    },
+    {
+      "id": "face",
+      "label": "脸部 · 1024px高密图集/4手绘表情",
+      "catchlightTag": "face",
+      "role": "face",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/13_face.webp",
+      "zIndex": 18,
+      "zDepth": 0.92,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5167,
+        "y": 0.1992
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9884,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4329,
+          0.0894,
+          0.1543,
+          0.1111
+        ]
+      }
+    },
+    {
+      "id": "irides",
+      "label": "双瞳 · 2K琥珀金光视线与星光呼吸",
+      "catchlightTag": "irides-l",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/14_irides.webp",
+      "zIndex": 19,
+      "zDepth": 1,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5167,
+        "y": 0.1501
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9995,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4707,
+          0.1359,
+          0.0924,
+          0.0278
+        ]
+      }
+    },
+    {
+      "id": "front_hair",
+      "label": "前发 · 蕾丝发带与赤铜空气刘海",
+      "catchlightTag": "front hair",
+      "role": "front_hair",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/15_front_hair.webp",
+      "zIndex": 20,
+      "zDepth": 1.1,
+      "gridCols": 28,
+      "gridRows": 30,
+      "pivot": {
+        "x": 0.5167,
+        "y": 0.0951
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9782,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4128,
+          0.0408,
+          0.2259,
+          0.2439
+        ]
+      }
+    },
+    {
+      "id": "face_closed_eyes",
+      "label": "闭眼表情层 (2K高密 · 保留泪痣)",
+      "catchlightTag": "face-closed",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-05-amber-maid/optimized/16_face_closed_eyes.webp",
+      "zIndex": 21,
+      "zDepth": 0.93,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5167,
+        "y": 0.1992
+      },
+      "visible": false,
+      "alphaStats": {
+        "transparentRatio": 0.9884,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4329,
+          0.0894,
+          0.1543,
+          0.1111
+        ]
+      }
+    }
+  ],
+  "lightingTheme": "moonlight",
+  "faceAtlasRect": [
+    0.41694,
+    0.07541,
+    0.60324,
+    0.21452
+  ],
+  "expressionLayers": {
+    "tsun": "/generated/demo-05-amber-maid/optimized/17_face_tsun.webp",
+    "shy": "/generated/demo-05-amber-maid/optimized/18_face_shy.webp",
+    "smug": "/generated/demo-05-amber-maid/optimized/19_face_smug.webp",
+    "surprised": "/generated/demo-05-amber-maid/optimized/20_face_surprised.webp"
+  },
+  "voiceBank": {
+    "greeting": "/generated/demo-05-amber-maid/voice/greeting.mp3",
+    "headpat": "/generated/demo-05-amber-maid/voice/headpat.mp3",
+    "cheek": "/generated/demo-05-amber-maid/voice/cheek.mp3",
+    "chest": "/generated/demo-05-amber-maid/voice/chest.mp3",
+    "skirt": "/generated/demo-05-amber-maid/voice/skirt.mp3",
+    "ribbon": "/generated/demo-05-amber-maid/voice/ribbon.mp3",
+    "stocking_slide": "/generated/demo-05-amber-maid/voice/stocking_slide.mp3",
+    "stocking_tear": "/generated/demo-05-amber-maid/voice/stocking_tear.mp3",
+    "tsun": "/generated/demo-05-amber-maid/voice/tsun.mp3",
+    "shy": "/generated/demo-05-amber-maid/voice/shy.mp3",
+    "smug": "/generated/demo-05-amber-maid/voice/smug.mp3"
+  },
+  "skeleton": {
+    "legSplitX": 0.5156,
+    "bones": [
+      {
+        "id": "root",
+        "parent": null,
+        "x": 0.5008,
+        "y": 0.9588,
+        "tx": 0.5307,
+        "ty": 0.455
+      },
+      {
+        "id": "pelvis",
+        "parent": "root",
+        "x": 0.5307,
+        "y": 0.455,
+        "tx": 0.5181,
+        "ty": 0.365
+      },
+      {
+        "id": "spine",
+        "parent": "pelvis",
+        "x": 0.5181,
+        "y": 0.365,
+        "tx": 0.5158,
+        "ty": 0.282
+      },
+      {
+        "id": "chest",
+        "parent": "spine",
+        "x": 0.5158,
+        "y": 0.282,
+        "tx": 0.5055,
+        "ty": 0.1992
+      },
+      {
+        "id": "neck",
+        "parent": "chest",
+        "x": 0.5055,
+        "y": 0.1992,
+        "tx": 0.518,
+        "ty": 0.133
+      },
+      {
+        "id": "head",
+        "parent": "neck",
+        "x": 0.518,
+        "y": 0.133,
+        "tx": 0.518,
+        "ty": 0.048
+      },
+      {
+        "id": "l_upper_arm",
+        "parent": "chest",
+        "x": 0.416,
+        "y": 0.228,
+        "tx": 0.434,
+        "ty": 0.354
+      },
+      {
+        "id": "l_forearm",
+        "parent": "l_upper_arm",
+        "x": 0.434,
+        "y": 0.354,
+        "tx": 0.580,
+        "ty": 0.365
+      },
+      {
+        "id": "l_hand",
+        "parent": "l_forearm",
+        "x": 0.580,
+        "y": 0.365,
+        "tx": 0.656,
+        "ty": 0.382
+      },
+      {
+        "id": "r_upper_arm",
+        "parent": "chest",
+        "x": 0.584,
+        "y": 0.228,
+        "tx": 0.618,
+        "ty": 0.352
+      },
+      {
+        "id": "r_forearm",
+        "parent": "r_upper_arm",
+        "x": 0.618,
+        "y": 0.352,
+        "tx": 0.684,
+        "ty": 0.456
+      },
+      {
+        "id": "r_hand",
+        "parent": "r_forearm",
+        "x": 0.684,
+        "y": 0.456,
+        "tx": 0.712,
+        "ty": 0.514
+      },
+      {
+        "id": "l_thigh",
+        "parent": "pelvis",
+        "x": 0.4613,
+        "y": 0.475,
+        "tx": 0.4333,
+        "ty": 0.662
+      },
+      {
+        "id": "l_calf",
+        "parent": "l_thigh",
+        "x": 0.4333,
+        "y": 0.662,
+        "tx": 0.374,
+        "ty": 0.9108
+      },
+      {
+        "id": "l_foot",
+        "parent": "l_calf",
+        "x": 0.374,
+        "y": 0.9108,
+        "tx": 0.3724,
+        "ty": 0.9588
+      },
+      {
+        "id": "r_thigh",
+        "parent": "pelvis",
+        "x": 0.6001,
+        "y": 0.475,
+        "tx": 0.6162,
+        "ty": 0.662
+      },
+      {
+        "id": "r_calf",
+        "parent": "r_thigh",
+        "x": 0.6162,
+        "y": 0.662,
+        "tx": 0.6292,
+        "ty": 0.8902
+      },
+      {
+        "id": "r_foot",
+        "parent": "r_calf",
+        "x": 0.6292,
+        "y": 0.8902,
+        "tx": 0.6292,
+        "ty": 0.9362
+      }
+    ]
+  },
+  "cinemaVideoUrl": "/generated/demo-05-amber-maid/cinema_intro.mp4",
+  "sceneBackgroundTwilightUrl": "/generated/demo-05-amber-maid/scene_bg_twilight.webp"
+}

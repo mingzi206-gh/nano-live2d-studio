@@ -1,0 +1,526 @@
+{
+  "id": "demo-06-silver-heiress",
+  "name": "克洛伊 · 银月绯夜伯爵夫人",
+  "subtitle": "Anima 瓷肌零油光 · 银白长发黑玫瑰 · 黑金绯红高定曳尾礼服 + 手绘撕丝",
+  "sourceImageUrl": "/generated/demo-06-silver-heiress/src_img.webp",
+  "sceneBackgroundUrl": "/generated/demo-06-silver-heiress/scene_bg.webp",
+  "story": {
+    "title": "克洛伊 · 冯 · 斯卡莱特",
+    "englishTitle": "CHLOE VON SCARLET · COUNTESS OF THE CRIMSON SALON",
+    "era": "绯月纪元 · 午夜暴雨",
+    "setting": "黑曜石古堡顶层 · 绯夜玫瑰红酒沙龙",
+    "quote": "哼……这杯 1898 年的波尔多可比阁下的借口珍贵多了。再凑近半步，我可不保证酒杯还稳着。",
+    "bio": "掌管黑曜石古堡午夜酒廊的高冷伯爵夫人。如冷月倾泻的银白长直发别着黑丝绒玫瑰与金星发簪，半眯银绯狐狸眼与右眼泪痣写满居高临下的傲慢与疏离。一身黑金暗纹绯红高定束腰礼服曳着绯红暗金拖尾，指尖轻晃红酒杯，唯有被触碰颈环与金蕾丝黑丝时才会悄悄泛起绯红。",
+    "traits": [
+      "Anima 瓷感哑光肌 · 零油光高级冷艳",
+      "银白流瀑长发 · 黑玫瑰金星发簪",
+      "黑金绯红不对称拖尾礼服 + 红酒杯",
+      "16层物理序 + 金蕾丝口手绘可撕20D黑丝"
+    ],
+    "lightingNote": "双引擎解耦融合：Anima Aesthetic v1.1 日系瓷白高冷人像 × Krea 2 16:9 血月暴雨黑曜石红酒沙龙",
+    "craftNote": "Anima v1.1 + RMBG-2.0 -> Neon 锚点 -> NB3 16层圆顶防露边颈柱+手绘可撕黑丝 -> WebGL2 60 FPS"
+  },
+  "width": 1024,
+  "height": 1536,
+  "createdAt": "2026-12-10T15:37:20.000Z",
+  "stats": {
+    "totalLayers": 14,
+    "apiCalls": 8,
+    "model": "Anima Aesthetic v1.1 (Porcelain) + Krea 2 Scene + Neon + NB3",
+    "resolution": "2K+1K"
+  },
+  "skinColor": [
+    253,
+    234,
+    228
+  ],
+  "landmarks": {
+    "headCenter": {
+      "x": 0.515,
+      "y": 0.115
+    },
+    "headRadius": {
+      "rx": 0.068,
+      "ry": 0.065
+    },
+    "neckPivot": {
+      "x": 0.5127,
+      "y": 0.1745
+    },
+    "leftEye": {
+      "x": 0.4909,
+      "y": 0.1275,
+      "rx": 0.019,
+      "ry": 0.008
+    },
+    "rightEye": {
+      "x": 0.5442,
+      "y": 0.1327,
+      "rx": 0.019,
+      "ry": 0.008
+    },
+    "leftBrow": {
+      "w": 0.036,
+      "x": 0.487,
+      "y": 0.116
+    },
+    "rightBrow": {
+      "w": 0.034,
+      "x": 0.552,
+      "y": 0.12
+    },
+    "mouth": {
+      "x": 0.5142,
+      "y": 0.1587,
+      "rx": 0.0127,
+      "ry": 0.005
+    },
+    "leftCheek": {
+      "r": 0.015,
+      "x": 0.48,
+      "y": 0.143
+    },
+    "rightCheek": {
+      "r": 0.015,
+      "x": 0.548,
+      "y": 0.146
+    },
+    "chestCenter": {
+      "r": 0.048,
+      "x": 0.532,
+      "y": 0.275
+    },
+    "hairRoots": [
+      {
+        "layerId": "hair_tail_l",
+        "stiffness": 0.4,
+        "tipX": 0.24,
+        "tipY": 0.54,
+        "x": 0.435,
+        "y": 0.13
+      },
+      {
+        "layerId": "hair_tail_r",
+        "stiffness": 0.4,
+        "tipX": 0.76,
+        "tipY": 0.53,
+        "x": 0.585,
+        "y": 0.14
+      },
+      {
+        "layerId": "front_hair",
+        "stiffness": 0.7,
+        "tipX": 0.53,
+        "tipY": 0.145,
+        "x": 0.515,
+        "y": 0.055
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "back_hair",
+      "label": "后发 · 银白流瀑直发",
+      "catchlightTag": "back hair",
+      "role": "back_hair",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/01_back_hair.webp",
+      "zIndex": 0,
+      "zDepth": -0.6,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.0901
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.875,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.2979,
+          0.0521,
+          0.4316,
+          0.5241
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_l",
+      "label": "左侧银月披肩发翼",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_l",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/02_hair_tail_l.webp",
+      "zIndex": 1,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.435,
+        "y": 0.13
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9563,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.1934,
+          0.11,
+          0.2812,
+          0.4831
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_r",
+      "label": "右侧银月披肩发翼",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_r",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/03_hair_tail_r.webp",
+      "zIndex": 2,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.585,
+        "y": 0.14
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.973,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5225,
+          0.1211,
+          0.2695,
+          0.4583
+        ]
+      }
+    },
+    {
+      "id": "back_ribbon",
+      "label": "绯红暗金不对称曳地长拖尾",
+      "catchlightTag": "back ribbon",
+      "role": "back_ribbon",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/04_back_ribbon.webp",
+      "zIndex": 3,
+      "zDepth": -0.15,
+      "gridCols": 22,
+      "gridRows": 26,
+      "pivot": {
+        "x": 0.5917,
+        "y": 0.3743
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9281,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4277,
+          0.3743,
+          0.3281,
+          0.4805
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "label": "素体 · 黑金酒红高定束腰/瓷白光腿",
+      "catchlightTag": "topwear",
+      "role": "body",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/05_body.webp",
+      "zIndex": 4,
+      "zDepth": 0.1,
+      "gridCols": 32,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.9583
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.8672,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3281,
+          0.1432,
+          0.4785,
+          0.8158
+        ]
+      }
+    },
+    {
+      "id": "stocking_l",
+      "label": "左侧金蕾丝20D可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-l",
+      "role": "stocking_l",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/06_stocking_l.webp",
+      "zIndex": 5,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.4703,
+        "y": 0.708
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9762,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4141,
+          0.5091,
+          0.1123,
+          0.4421
+        ]
+      },
+      "tornImageUrl": "/generated/demo-06-silver-heiress/optimized/06_stocking_l_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.4513,
+          "v": 0.5767,
+          "r": 0.044
+        },
+        {
+          "u": 0.4956,
+          "v": 0.65,
+          "r": 0.0479
+        }
+      ]
+    },
+    {
+      "id": "stocking_r",
+      "label": "右侧金蕾丝20D可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-r",
+      "role": "stocking_r",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/07_stocking_r.webp",
+      "zIndex": 6,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.5703,
+        "y": 0.7074
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9757,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5117,
+          0.5026,
+          0.1172,
+          0.4551
+        ]
+      },
+      "tornImageUrl": "/generated/demo-06-silver-heiress/optimized/07_stocking_r_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.5783,
+          "v": 0.5792,
+          "r": 0.0475
+        },
+        {
+          "u": 0.5593,
+          "v": 0.7097,
+          "r": 0.0497
+        }
+      ]
+    },
+    {
+      "id": "shoes_front",
+      "label": "黑金雕花细跟高跟鞋 · 前景遮罩",
+      "catchlightTag": "shoes-front",
+      "role": "shoes_front",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/10_shoes_front.webp",
+      "zIndex": 7,
+      "zDepth": 0.22,
+      "gridCols": 22,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.5249,
+        "y": 0.9583
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9974,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4912,
+          0.8379,
+          0.0674,
+          0.1211
+        ]
+      }
+    },
+    {
+      "id": "skirt",
+      "label": "黑金暗纹侧腰荷叶裙摆",
+      "catchlightTag": "skirt",
+      "role": "skirt",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/11_skirt.webp",
+      "zIndex": 8,
+      "zDepth": 0.26,
+      "gridCols": 38,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.6489,
+        "y": 0.4024
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9897,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5527,
+          0.3763,
+          0.1924,
+          0.1185
+        ]
+      }
+    },
+    {
+      "id": "hands_front",
+      "label": "红酒高脚杯与黑蕾丝腕饰双手 · 前景",
+      "catchlightTag": "hands-front",
+      "role": "hands_front",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/12_hands_front.webp",
+      "zIndex": 9,
+      "zDepth": 0.34,
+      "gridCols": 24,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.5747,
+        "y": 0.3271
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.983,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3428,
+          0.2461,
+          0.4639,
+          0.1621
+        ]
+      }
+    },
+    {
+      "id": "face",
+      "label": "脸部 · 银绯傲慢狐狸眼/右眼泪痣",
+      "catchlightTag": "face",
+      "role": "face",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/13_face.webp",
+      "zIndex": 10,
+      "zDepth": 0.92,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.1745
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9908,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4385,
+          0.0775,
+          0.1387,
+          0.0983
+        ]
+      }
+    },
+    {
+      "id": "irides",
+      "label": "双瞳 · 银绯棱镜视线与微颤",
+      "catchlightTag": "irides-l",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/14_irides.webp",
+      "zIndex": 11,
+      "zDepth": 1,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.1301
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9997,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4824,
+          0.1224,
+          0.0693,
+          0.0156
+        ]
+      }
+    },
+    {
+      "id": "front_hair",
+      "label": "前发 · 黑玫瑰金星发簪与银白刘海",
+      "catchlightTag": "front hair",
+      "role": "front_hair",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/15_front_hair.webp",
+      "zIndex": 12,
+      "zDepth": 1.1,
+      "gridCols": 28,
+      "gridRows": 30,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.0751
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9836,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3809,
+          0.0404,
+          0.2197,
+          0.1667
+        ]
+      }
+    },
+    {
+      "id": "face_closed_eyes",
+      "label": "闭眼表情层 (NB3 · 保留泪痣)",
+      "catchlightTag": "face-closed",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-06-silver-heiress/optimized/16_face_closed_eyes.webp",
+      "zIndex": 13,
+      "zDepth": 0.93,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.1745
+      },
+      "visible": false,
+      "alphaStats": {
+        "transparentRatio": 0.9908,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4385,
+          0.0775,
+          0.1387,
+          0.0983
+        ]
+      }
+    }
+  ]
+}

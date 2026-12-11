@@ -1,0 +1,590 @@
+{
+  "id": "demo-08-crimson-princess",
+  "name": "猩红 · 黑曜石酒廊大小姐",
+  "subtitle": "2K精雕去油瓷肌 · 黑长直绯红挑染 · 宝石红眸傲娇 + 红酒杯 + 独立留缝手绘撕丝",
+  "sourceImageUrl": "/generated/demo-08-crimson-princess/src_img.webp",
+  "sceneBackgroundUrl": "/generated/demo-08-crimson-princess/scene_bg.webp",
+  "story": {
+    "title": "猩红 · 维奥莱特 · 斯卡莱特",
+    "englishTitle": "SCARLET · OBSIDIAN SALON HEIRESS",
+    "era": "绯月纪元 · 午夜酒会",
+    "setting": "黑曜石古堡顶层 · 绯夜玫瑰红酒沙龙",
+    "quote": "这杯酒我只敬能让我看上眼的人。至于阁下……先把视线从吊袜带上挪开再说？",
+    "bio": "黑长直发丝下藏着炽烈绯红内层挑染的傲娇酒廊千金。宝石般清澈的猩红双眸带着一抹若即若离的狡黠轻笑，一手轻举水晶红酒杯、一手轻提黑红荷叶蓬蓬裙摆，裙缘垂落两缕纤细古董金链与红宝石坠饰。霓虹门禁 6/6 全绿黄金 6.2 头身比，双腿留缝笔直修长。",
+    "traits": [
+      "NoobAI-XL 2K Hires.Fix · 6.2 黄金头身比",
+      "黑长直 + 绯红内挑染 · 猩红宝石眸",
+      "黑红蕾丝露肩蓬蓬裙 + 水晶红酒杯",
+      "16层物理序 + 独立留缝手绘可撕20D黑丝"
+    ],
+    "lightingNote": "双引擎解耦融合：NoobAI-XL 1.1 2K Hires.Fix 黑红瓷感千金 × Krea 2 16:9 血月暴雨黑曜石红酒沙龙",
+    "craftNote": "NoobAI-XL 1.1 (2K) + RMBG-2.0 -> Neon 6/6全绿门禁 -> NB3 16层圆顶颈柱+手绘撕丝 -> WebGL2 60 FPS"
+  },
+  "width": 1024,
+  "height": 1536,
+  "createdAt": "2026-12-10T15:29:14.000Z",
+  "stats": {
+    "totalLayers": 16,
+    "apiCalls": 8,
+    "model": "NoobAI-XL 1.1 (2K Hires.Fix) + Krea 2 Scene + Neon + NB3",
+    "resolution": "2K+1K"
+  },
+  "skinColor": [
+    252,
+    240,
+    234
+  ],
+  "landmarks": {
+    "headCenter": {
+      "x": 0.5,
+      "y": 0.115
+    },
+    "headRadius": {
+      "rx": 0.075,
+      "ry": 0.068
+    },
+    "neckPivot": {
+      "x": 0.4849,
+      "y": 0.1803
+    },
+    "leftEye": {
+      "x": 0.464,
+      "y": 0.1254,
+      "rx": 0.0215,
+      "ry": 0.008
+    },
+    "rightEye": {
+      "x": 0.5332,
+      "y": 0.139,
+      "rx": 0.0215,
+      "ry": 0.008
+    },
+    "leftBrow": {
+      "w": 0.036,
+      "x": 0.47,
+      "y": 0.111
+    },
+    "rightBrow": {
+      "w": 0.036,
+      "x": 0.54,
+      "y": 0.122
+    },
+    "mouth": {
+      "x": 0.4902,
+      "y": 0.1626,
+      "rx": 0.0122,
+      "ry": 0.005
+    },
+    "leftCheek": {
+      "r": 0.016,
+      "x": 0.46,
+      "y": 0.144
+    },
+    "rightCheek": {
+      "r": 0.016,
+      "x": 0.53,
+      "y": 0.153
+    },
+    "chestCenter": {
+      "r": 0.045,
+      "x": 0.488,
+      "y": 0.27
+    },
+    "hairRoots": [
+      {
+        "layerId": "hair_tail_l",
+        "stiffness": 0.35,
+        "tipX": 0.245,
+        "tipY": 0.475,
+        "x": 0.422,
+        "y": 0.145
+      },
+      {
+        "layerId": "hair_tail_r",
+        "stiffness": 0.35,
+        "tipX": 0.765,
+        "tipY": 0.46,
+        "x": 0.578,
+        "y": 0.155
+      },
+      {
+        "layerId": "front_hair",
+        "stiffness": 0.6,
+        "tipX": 0.5,
+        "tipY": 0.135,
+        "x": 0.508,
+        "y": 0.068
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "back_hair",
+      "label": "后发 · 黑长直绯红内挑染瀑布",
+      "catchlightTag": "back hair",
+      "role": "back_hair",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/01_back_hair.webp",
+      "zIndex": 0,
+      "zDepth": -0.6,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.4986,
+        "y": 0.0922
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.892,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.2998,
+          0.041,
+          0.3936,
+          0.4505
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_l",
+      "label": "左侧黑红长发卷缕",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_l",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/02_hair_tail_l.webp",
+      "zIndex": 1,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.422,
+        "y": 0.145
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9753,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.1777,
+          0.1172,
+          0.2822,
+          0.3893
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_r",
+      "label": "右侧黑红长发卷缕",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_r",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/03_hair_tail_r.webp",
+      "zIndex": 2,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.578,
+        "y": 0.155
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9636,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5049,
+          0.1243,
+          0.3184,
+          0.3717
+        ]
+      }
+    },
+    {
+      "id": "back_ribbon",
+      "label": "裙缘古董金链与红宝石垂坠",
+      "catchlightTag": "back ribbon",
+      "role": "back_ribbon",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/04_back_ribbon.webp",
+      "zIndex": 3,
+      "zDepth": -0.15,
+      "gridCols": 22,
+      "gridRows": 26,
+      "pivot": {
+        "x": 0.5181,
+        "y": 0.3835
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9968,
+        "minAlpha": 0,
+        "maxAlpha": 254,
+        "bbox": [
+          0.3018,
+          0.3835,
+          0.4326,
+          0.375
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "label": "素体 · 黑蕾丝露肩束腰/安全裤/瓷白光腿",
+      "catchlightTag": "topwear",
+      "role": "body",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/05_body.webp",
+      "zIndex": 4,
+      "zDepth": 0.1,
+      "gridCols": 32,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.4986,
+        "y": 0.959
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.8602,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.1875,
+          0.1569,
+          0.5439,
+          0.8027
+        ]
+      }
+    },
+    {
+      "id": "stocking_l",
+      "label": "左侧花边20D可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-l",
+      "role": "stocking_l",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/06_stocking_l.webp",
+      "zIndex": 5,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.4043,
+        "y": 0.7178
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9733,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3164,
+          0.5215,
+          0.1758,
+          0.4362
+        ]
+      },
+      "tornImageUrl": "/generated/demo-08-crimson-princess/optimized/06_stocking_l_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.4418,
+          "v": 0.582,
+          "r": 0.044
+        },
+        {
+          "u": 0.4582,
+          "v": 0.6462,
+          "r": 0.0488
+        },
+        {
+          "u": 0.3682,
+          "v": 0.7454,
+          "r": 0.0558
+        }
+      ]
+    },
+    {
+      "id": "stocking_r",
+      "label": "右侧花边20D可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-r",
+      "role": "stocking_r",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/07_stocking_r.webp",
+      "zIndex": 6,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.5537,
+        "y": 0.7174
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9743,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5068,
+          0.5208,
+          0.0938,
+          0.4368
+        ]
+      },
+      "tornImageUrl": "/generated/demo-08-crimson-princess/optimized/07_stocking_r_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.5615,
+          "v": 0.5885,
+          "r": 0.044
+        },
+        {
+          "u": 0.5299,
+          "v": 0.6485,
+          "r": 0.044
+        },
+        {
+          "u": 0.5782,
+          "v": 0.7305,
+          "r": 0.0572
+        }
+      ]
+    },
+    {
+      "id": "garter_l",
+      "label": "左侧黑缎吊袜带 · 动态解扣",
+      "catchlightTag": "garter-l",
+      "role": "garter_l",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/08_garter_l.webp",
+      "zIndex": 7,
+      "zDepth": 0.19,
+      "gridCols": 14,
+      "gridRows": 24,
+      "pivot": {
+        "x": 0.4429,
+        "y": 0.4518
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9992,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4336,
+          0.4518,
+          0.0186,
+          0.0742
+        ]
+      }
+    },
+    {
+      "id": "garter_r",
+      "label": "右侧黑缎吊袜带 · 动态解扣",
+      "catchlightTag": "garter-r",
+      "role": "garter_r",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/09_garter_r.webp",
+      "zIndex": 8,
+      "zDepth": 0.19,
+      "gridCols": 14,
+      "gridRows": 24,
+      "pivot": {
+        "x": 0.5581,
+        "y": 0.4518
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9992,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5488,
+          0.4518,
+          0.0186,
+          0.0742
+        ]
+      }
+    },
+    {
+      "id": "shoes_front",
+      "label": "黑金一字扣细跟高跟凉鞋 · 前景遮罩",
+      "catchlightTag": "shoes-front",
+      "role": "shoes_front",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/10_shoes_front.webp",
+      "zIndex": 9,
+      "zDepth": 0.22,
+      "gridCols": 22,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.4424,
+        "y": 0.959
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9953,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3164,
+          0.8353,
+          0.252,
+          0.1243
+        ]
+      }
+    },
+    {
+      "id": "skirt",
+      "label": "黑曜石荷叶多层红衬短裙",
+      "catchlightTag": "skirt",
+      "role": "skirt",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/11_skirt.webp",
+      "zIndex": 10,
+      "zDepth": 0.26,
+      "gridCols": 38,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.5058,
+        "y": 0.3526
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9389,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.2744,
+          0.3112,
+          0.4629,
+          0.1882
+        ]
+      }
+    },
+    {
+      "id": "hands_front",
+      "label": "红酒水晶杯与提裙黑蕾丝双手 · 前景",
+      "catchlightTag": "hands-front",
+      "role": "hands_front",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/12_hands_front.webp",
+      "zIndex": 11,
+      "zDepth": 0.34,
+      "gridCols": 24,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.4653,
+        "y": 0.2975
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9821,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.1875,
+          0.2018,
+          0.5557,
+          0.1914
+        ]
+      }
+    },
+    {
+      "id": "face",
+      "label": "脸部 · 猩红宝石眸/傲娇微挑轻笑",
+      "catchlightTag": "face",
+      "role": "face",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/13_face.webp",
+      "zIndex": 12,
+      "zDepth": 0.92,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.4986,
+        "y": 0.1803
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9878,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4238,
+          0.0677,
+          0.1504,
+          0.1139
+        ]
+      }
+    },
+    {
+      "id": "irides",
+      "label": "双瞳 · 绯红结晶视线与微颤",
+      "catchlightTag": "irides-l",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/14_irides.webp",
+      "zIndex": 13,
+      "zDepth": 1,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.4986,
+        "y": 0.1322
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9995,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4531,
+          0.1178,
+          0.0918,
+          0.0293
+        ]
+      }
+    },
+    {
+      "id": "front_hair",
+      "label": "前发 · 黑玫瑰发饰与黑长直空气刘海",
+      "catchlightTag": "front hair",
+      "role": "front_hair",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/15_front_hair.webp",
+      "zIndex": 14,
+      "zDepth": 1.1,
+      "gridCols": 28,
+      "gridRows": 30,
+      "pivot": {
+        "x": 0.4986,
+        "y": 0.0772
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9816,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3936,
+          0.041,
+          0.2539,
+          0.2057
+        ]
+      }
+    },
+    {
+      "id": "face_closed_eyes",
+      "label": "闭眼表情层 (NB3)",
+      "catchlightTag": "face-closed",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-08-crimson-princess/optimized/16_face_closed_eyes.webp",
+      "zIndex": 15,
+      "zDepth": 0.93,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.4986,
+        "y": 0.1803
+      },
+      "visible": false,
+      "alphaStats": {
+        "transparentRatio": 0.9878,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4238,
+          0.0677,
+          0.1504,
+          0.1139
+        ]
+      }
+    }
+  ]
+}

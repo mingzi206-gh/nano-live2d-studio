@@ -1,0 +1,536 @@
+{
+  "id": "demo-07-cat-maid",
+  "name": "露娜 · 月影猫耳蕾丝女仆长",
+  "subtitle": "Anima 瓷感颜巅 · 黑金猫耳蕾丝发饰 · 紫金棱镜眸 + 曳地白纱缎带 + 手绘撕丝",
+  "sourceImageUrl": "/generated/demo-07-cat-maid/src_img.webp",
+  "sceneBackgroundUrl": "/generated/demo-07-cat-maid/scene_bg.webp",
+  "story": {
+    "title": "露娜 · 西尔维娅 · 诺克提斯",
+    "englishTitle": "LUNA · MOONSHADOW CAT-LACE MAID OF THE OBSERVATORY",
+    "era": "维多利亚星夜 · 银月满潮",
+    "setting": "月光蔷薇观星茶室 · 星空露台",
+    "quote": "阁下……猫耳发饰只是茶室的夜礼服规矩，才不是特意戴给你看的。手不许乱碰围裙边。",
+    "bio": "头戴黑金尚蒂伊蕾丝猫耳发饰、身着月光白纱与黑金弯月刺绣束腰的冷艳女仆长。紫金棱镜眸泛着清透琉璃微光，身后垂落两道繁复的半透明白花蕾丝曳地缎带与金色星坠。平时总是轻拢双手端着完美的优雅姿态，却极怕被轻抚猫耳、挑起裙摆或划破黑丝。",
+    "traits": [
+      "Anima 博物馆级瓷白肌 · 黑金猫耳蕾丝",
+      "紫金棱镜宝石眸 · 右眼泪痣",
+      "繁复白纱蕾丝曳地双缎带 + 金星坠物理",
+      "16层物理序 + 尚蒂伊蕾丝口手绘可撕黑丝"
+    ],
+    "lightingNote": "双引擎解耦融合：Anima Aesthetic v1.1 通透瓷白猫耳女仆 × Krea 2 16:9 月光玫瑰窗观星茶室",
+    "craftNote": "Anima v1.1 + RMBG-2.0 -> Neon 锚点 -> NB3 16层圆顶防露边颈柱+手绘可撕黑丝 -> WebGL2 60 FPS"
+  },
+  "width": 1024,
+  "height": 1536,
+  "createdAt": "2026-12-10T15:29:03.000Z",
+  "stats": {
+    "totalLayers": 14,
+    "apiCalls": 8,
+    "model": "Anima Aesthetic v1.1 (Porcelain) + Krea 2 Scene + Neon + NB3",
+    "resolution": "2K+1K"
+  },
+  "skinColor": [
+    252,
+    221,
+    210
+  ],
+  "landmarks": {
+    "headCenter": {
+      "x": 0.513,
+      "y": 0.139
+    },
+    "headRadius": {
+      "rx": 0.075,
+      "ry": 0.061
+    },
+    "neckPivot": {
+      "x": 0.5234,
+      "y": 0.1973
+    },
+    "leftEye": {
+      "x": 0.4767,
+      "y": 0.1578,
+      "rx": 0.0244,
+      "ry": 0.0088
+    },
+    "rightEye": {
+      "x": 0.5438,
+      "y": 0.1475,
+      "rx": 0.0244,
+      "ry": 0.0088
+    },
+    "leftBrow": {
+      "w": 0.036,
+      "x": 0.475,
+      "y": 0.14
+    },
+    "rightBrow": {
+      "w": 0.036,
+      "x": 0.545,
+      "y": 0.132
+    },
+    "mouth": {
+      "x": 0.5215,
+      "y": 0.1808,
+      "rx": 0.0142,
+      "ry": 0.005
+    },
+    "leftCheek": {
+      "r": 0.016,
+      "x": 0.476,
+      "y": 0.171
+    },
+    "rightCheek": {
+      "r": 0.016,
+      "x": 0.552,
+      "y": 0.163
+    },
+    "chestCenter": {
+      "r": 0.045,
+      "x": 0.516,
+      "y": 0.288
+    },
+    "hairRoots": [
+      {
+        "layerId": "hair_tail_l",
+        "stiffness": 0.35,
+        "tipX": 0.14,
+        "tipY": 0.37,
+        "x": 0.425,
+        "y": 0.175
+      },
+      {
+        "layerId": "hair_tail_r",
+        "stiffness": 0.35,
+        "tipX": 0.87,
+        "tipY": 0.355,
+        "x": 0.595,
+        "y": 0.165
+      },
+      {
+        "layerId": "front_hair",
+        "stiffness": 0.75,
+        "tipX": 0.51,
+        "tipY": 0.15,
+        "x": 0.502,
+        "y": 0.082
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "back_hair",
+      "label": "后发 · 银紫星光长发瀑布",
+      "catchlightTag": "back hair",
+      "role": "back_hair",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/01_back_hair.webp",
+      "zIndex": 0,
+      "zDepth": -0.6,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.1126
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9072,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3135,
+          0.0625,
+          0.3916,
+          0.388
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_l",
+      "label": "左侧银紫飞扬长发翼",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_l",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/02_hair_tail_l.webp",
+      "zIndex": 1,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.425,
+        "y": 0.175
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9583,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.0859,
+          0.1276,
+          0.4189,
+          0.362
+        ]
+      }
+    },
+    {
+      "id": "hair_tail_r",
+      "label": "右侧银紫飞扬长发翼",
+      "catchlightTag": "side hair",
+      "role": "hair_tail_r",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/03_hair_tail_r.webp",
+      "zIndex": 2,
+      "zDepth": -0.4,
+      "gridCols": 22,
+      "gridRows": 28,
+      "pivot": {
+        "x": 0.595,
+        "y": 0.165
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9547,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5332,
+          0.069,
+          0.375,
+          0.4349
+        ]
+      }
+    },
+    {
+      "id": "back_ribbon",
+      "label": "巨型白花蕾丝曳地双缎带 · 金星坠",
+      "catchlightTag": "back ribbon",
+      "role": "back_ribbon",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/04_back_ribbon.webp",
+      "zIndex": 3,
+      "zDepth": -0.15,
+      "gridCols": 22,
+      "gridRows": 26,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.349
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.8647,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.1895,
+          0.349,
+          0.6416,
+          0.4759
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "label": "素体 · 黑金弯月束腰/安全裤/瓷白光腿",
+      "catchlightTag": "topwear",
+      "role": "body",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/05_body.webp",
+      "zIndex": 4,
+      "zDepth": 0.1,
+      "gridCols": 32,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.9577
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.864,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3037,
+          0.1667,
+          0.4258,
+          0.7917
+        ]
+      }
+    },
+    {
+      "id": "stocking_l",
+      "label": "左侧蕾丝口20D可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-l",
+      "role": "stocking_l",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/06_stocking_l.webp",
+      "zIndex": 5,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.4673,
+        "y": 0.6941
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9705,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4043,
+          0.4785,
+          0.126,
+          0.4792
+        ]
+      },
+      "tornImageUrl": "/generated/demo-07-cat-maid/optimized/06_stocking_l_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.4464,
+          "v": 0.5477,
+          "r": 0.0466
+        },
+        {
+          "u": 0.4859,
+          "v": 0.64,
+          "r": 0.044
+        },
+        {
+          "u": 0.4618,
+          "v": 0.7402,
+          "r": 0.044
+        }
+      ]
+    },
+    {
+      "id": "stocking_r",
+      "label": "右侧蕾丝口20D可撕黑丝 · 下拉/横划",
+      "catchlightTag": "stocking-r",
+      "role": "stocking_r",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/07_stocking_r.webp",
+      "zIndex": 6,
+      "zDepth": 0.16,
+      "gridCols": 28,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.5679,
+        "y": 0.685
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9736,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.5098,
+          0.4753,
+          0.1162,
+          0.4661
+        ]
+      },
+      "tornImageUrl": "/generated/demo-07-cat-maid/optimized/07_stocking_r_torn.webp",
+      "tearSpots": [
+        {
+          "u": 0.5805,
+          "v": 0.5387,
+          "r": 0.0484
+        },
+        {
+          "u": 0.5377,
+          "v": 0.6245,
+          "r": 0.0506
+        },
+        {
+          "u": 0.5708,
+          "v": 0.6961,
+          "r": 0.0449
+        }
+      ]
+    },
+    {
+      "id": "shoes_front",
+      "label": "黑金交叉绑带尖头高跟鞋 · 前景遮罩",
+      "catchlightTag": "shoes-front",
+      "role": "shoes_front",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/10_shoes_front.webp",
+      "zIndex": 7,
+      "zDepth": 0.22,
+      "gridCols": 22,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.5176,
+        "y": 0.9577
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9951,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4707,
+          0.8255,
+          0.0938,
+          0.1328
+        ]
+      }
+    },
+    {
+      "id": "skirt",
+      "label": "黑金弯月刺绣短裙与象牙蕾丝围裙",
+      "catchlightTag": "skirt",
+      "role": "skirt",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/11_skirt.webp",
+      "zIndex": 8,
+      "zDepth": 0.26,
+      "gridCols": 38,
+      "gridRows": 38,
+      "pivot": {
+        "x": 0.5147,
+        "y": 0.3577
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9724,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3418,
+          0.3288,
+          0.3457,
+          0.1315
+        ]
+      }
+    },
+    {
+      "id": "hands_front",
+      "label": "优雅轻拢白纱袖口双手 · 前景不裁切",
+      "catchlightTag": "hands-front",
+      "role": "hands_front",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/12_hands_front.webp",
+      "zIndex": 9,
+      "zDepth": 0.34,
+      "gridCols": 24,
+      "gridRows": 18,
+      "pivot": {
+        "x": 0.5171,
+        "y": 0.3829
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9826,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.3057,
+          0.3301,
+          0.4229,
+          0.1055
+        ]
+      }
+    },
+    {
+      "id": "face",
+      "label": "脸部 · 紫金棱镜宝石眸/右眼泪痣",
+      "catchlightTag": "face",
+      "role": "face",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/13_face.webp",
+      "zIndex": 10,
+      "zDepth": 0.92,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.1973
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9882,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4375,
+          0.0885,
+          0.1504,
+          0.1107
+        ]
+      }
+    },
+    {
+      "id": "irides",
+      "label": "双瞳 · 紫金星光视线与微颤",
+      "catchlightTag": "irides-l",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/14_irides.webp",
+      "zIndex": 11,
+      "zDepth": 1,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.1526
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9996,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4668,
+          0.1419,
+          0.0879,
+          0.0221
+        ]
+      }
+    },
+    {
+      "id": "front_hair",
+      "label": "前发 · 黑金蕾丝猫耳发饰与银紫刘海",
+      "catchlightTag": "front hair",
+      "role": "front_hair",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/15_front_hair.webp",
+      "zIndex": 12,
+      "zDepth": 1.1,
+      "gridCols": 28,
+      "gridRows": 30,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.0976
+      },
+      "visible": true,
+      "alphaStats": {
+        "transparentRatio": 0.9741,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.376,
+          0.041,
+          0.2656,
+          0.2096
+        ]
+      }
+    },
+    {
+      "id": "face_closed_eyes",
+      "label": "闭眼表情层 (NB3 · 保留泪痣)",
+      "catchlightTag": "face-closed",
+      "role": "accessory",
+      "imageUrl": "/generated/demo-07-cat-maid/optimized/16_face_closed_eyes.webp",
+      "zIndex": 13,
+      "zDepth": 0.93,
+      "gridCols": 44,
+      "gridRows": 42,
+      "pivot": {
+        "x": 0.5103,
+        "y": 0.1973
+      },
+      "visible": false,
+      "alphaStats": {
+        "transparentRatio": 0.9882,
+        "minAlpha": 0,
+        "maxAlpha": 255,
+        "bbox": [
+          0.4375,
+          0.0885,
+          0.1504,
+          0.1107
+        ]
+      }
+    }
+  ]
+}
