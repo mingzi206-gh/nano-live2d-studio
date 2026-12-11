@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:07:29.820Z",
+  "generatedAt": "2026-12-11T14:32:50.467Z",
   "characters": [
     {
       "id": "demo-05-amber-maid",
@@ -264,8 +264,8 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/05_body.webp",
           "zIndex": 5,
           "zDepth": 0.1,
-          "gridCols": 36,
-          "gridRows": 48,
+          "gridCols": 40,
+          "gridRows": 60,
           "pivot": {
             "x": 0.5167,
             "y": 0.9588
@@ -484,11 +484,11 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/12b1_upper_r.webp",
           "zIndex": 12,
           "zDepth": 0.26,
-          "gridCols": 24,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 32,
           "pivot": {
-            "x": 0.584,
-            "y": 0.228
+            "x": 0.5872,
+            "y": 0.2309
           },
           "visible": true,
           "alphaStats": {
@@ -496,10 +496,10 @@
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.5579,
-              0.2166,
-              0.0814,
-              0.1523
+              0.5677,
+              0.2179,
+              0.0625,
+              0.1437
             ]
           }
         },
@@ -511,11 +511,11 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/12b2_forearm_r.webp",
           "zIndex": 13,
           "zDepth": 0.28,
-          "gridCols": 24,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 32,
           "pivot": {
-            "x": 0.618,
-            "y": 0.352
+            "x": 0.611,
+            "y": 0.3485
           },
           "visible": true,
           "alphaStats": {
@@ -523,10 +523,10 @@
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.5931,
-              0.3338,
-              0.138,
-              0.1884
+              0.5944,
+              0.339,
+              0.1367,
+              0.1832
             ]
           }
         },
@@ -538,11 +538,11 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/12b3_puff_r.webp",
           "zIndex": 14,
           "zDepth": 0.3,
-          "gridCols": 24,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 32,
           "pivot": {
-            "x": 0.584,
-            "y": 0.228
+            "x": 0.5872,
+            "y": 0.2309
           },
           "visible": true,
           "alphaStats": {
@@ -550,10 +550,10 @@
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.5573,
-              0.2127,
-              0.1016,
-              0.1011
+              0.5521,
+              0.2075,
+              0.1068,
+              0.1063
             ]
           }
         },
@@ -565,11 +565,11 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/12a1_upper_l.webp",
           "zIndex": 15,
           "zDepth": 0.31,
-          "gridCols": 24,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 32,
           "pivot": {
-            "x": 0.416,
-            "y": 0.228
+            "x": 0.4062,
+            "y": 0.2326
           },
           "visible": true,
           "alphaStats": {
@@ -577,10 +577,10 @@
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.3848,
-              0.2309,
-              0.0892,
-              0.1424
+              0.3841,
+              0.2179,
+              0.0866,
+              0.1549
             ]
           }
         },
@@ -592,11 +592,11 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/12a2_forearm_l.webp",
           "zIndex": 16,
           "zDepth": 0.33,
-          "gridCols": 24,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 32,
           "pivot": {
-            "x": 0.434,
-            "y": 0.354
+            "x": 0.4481,
+            "y": 0.358
           },
           "visible": true,
           "alphaStats": {
@@ -604,10 +604,10 @@
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.4186,
-              0.3268,
-              0.2572,
-              0.0799
+              0.4349,
+              0.3333,
+              0.2409,
+              0.0734
             ]
           }
         },
@@ -619,11 +619,11 @@
           "imageUrl": "generated/demo-05-amber-maid/optimized/12a3_puff_l.webp",
           "zIndex": 17,
           "zDepth": 0.35,
-          "gridCols": 24,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 32,
           "pivot": {
-            "x": 0.416,
-            "y": 0.228
+            "x": 0.4062,
+            "y": 0.2326
           },
           "visible": true,
           "alphaStats": {
@@ -632,9 +632,9 @@
             "maxAlpha": 255,
             "bbox": [
               0.3581,
-              0.2148,
+              0.2114,
               0.0931,
-              0.1037
+              0.1072
             ]
           }
         },
@@ -827,49 +827,49 @@
           {
             "id": "l_upper_arm",
             "parent": "chest",
-            "x": 0.416,
-            "y": 0.228,
-            "tx": 0.434,
-            "ty": 0.354
+            "x": 0.4062,
+            "y": 0.2326,
+            "tx": 0.4481,
+            "ty": 0.358
           },
           {
             "id": "l_forearm",
             "parent": "l_upper_arm",
-            "x": 0.434,
-            "y": 0.354,
-            "tx": 0.58,
-            "ty": 0.365
+            "x": 0.4481,
+            "y": 0.358,
+            "tx": 0.5794,
+            "ty": 0.3683
           },
           {
             "id": "l_hand",
             "parent": "l_forearm",
-            "x": 0.58,
-            "y": 0.365,
+            "x": 0.5794,
+            "y": 0.3683,
             "tx": 0.656,
             "ty": 0.382
           },
           {
             "id": "r_upper_arm",
             "parent": "chest",
-            "x": 0.584,
-            "y": 0.228,
-            "tx": 0.618,
-            "ty": 0.352
+            "x": 0.5872,
+            "y": 0.2309,
+            "tx": 0.611,
+            "ty": 0.3485
           },
           {
             "id": "r_forearm",
             "parent": "r_upper_arm",
-            "x": 0.618,
-            "y": 0.352,
-            "tx": 0.684,
-            "ty": 0.456
+            "x": 0.611,
+            "y": 0.3485,
+            "tx": 0.6934,
+            "ty": 0.454
           },
           {
             "id": "r_hand",
             "parent": "r_forearm",
-            "x": 0.684,
-            "y": 0.456,
-            "tx": 0.712,
+            "x": 0.6934,
+            "y": 0.454,
+            "tx": 0.718,
             "ty": 0.514
           },
           {
