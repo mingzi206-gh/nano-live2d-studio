@@ -8,6 +8,10 @@
 
 ## Highlights
 
+- **Latent Gacha · AI Image-Model Cinema Gacha Lobby (`#gacha` ↔ `#studio`)**:
+  - **Real-Time WebGL2 Latent Denoising Collapse Shader**: Procedural 60 FPS GLSL ES 3.00 Gaussian latent nebula + rotating brass astrolabe + Voronoi crystal shatter fakeout break (`SR → SSR / SSR → UR`) + synchronized pure WebAudio cinema synthesis.
+  - **UR-02 Memorial Lobby (`维奥莱特 · 绯夜血月女爵`)**: Integrated 16:9 `NoobAI-XL 1.1` key visual reverse-stripped by NB3 into 3-plane cinema depth (empty Blood-Moon wine salon / breathing & real-blinking heroine / foreground inverse-parallax dark-blue roses) paired with a seamless 6s 1080p Omni 1.2 Flash break-screen intro and 4 bespoke Gemini 3.8 TTS voice lines.
+  - **16-Card Authentic Diffusion Pool (`2 UR + 4 SSR + 4 SR + 6 R`)**: Every card carries its genuine Colab L4 Model / Checkpoint / Seed / CFG / Sampler / Prompt recipe with 3D metallic foil tilt inspection, 1-click recipe copy, 10-pull 3D volumetric beam wall, soft-pity tracking, and 1-click jump into the Live2D Studio.
 - **Flagship UR Exoskeleton Character (`绯珀 · 琥珀红茶女仆长`)**:
   - **18-Bone 2D Exoskeleton & Tailored Spine2D Articulated Arms (`22 RGBA Layers`)**: Concentric feathered elbow hinges with shader joint-seam rim-light masking, zero-twist gravity-draped puff sleeves, live white lace shoulder-wing coupling, 3D Z-axis perspective arm foreshortening, aesthetic lighting/hand comfort envelopes, floor-grounded `HIP-IK` with contrapposto torso synergy, interactive glowing bone HUD (`B`), 5 bespoke skeletal poses, and COCO-17 JSON motion retargeting.
   - **1080p Hybrid Cinema Showcase (`大片`)**: Seamless 6s 1080p Omni 1.2 Flash loop matched 1:1 to the live stage; click anywhere on canvas to crossfade in 240ms directly into 60 FPS live WebGL2 interaction.
