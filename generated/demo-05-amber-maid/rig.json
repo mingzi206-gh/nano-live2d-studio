@@ -479,8 +479,8 @@
       "catchlightTag": "right upper arm",
       "role": "arm_upper_r",
       "imageUrl": "/generated/demo-05-amber-maid/optimized/12b1_upper_r.webp",
-      "zIndex": 12,
-      "zDepth": 0.26,
+      "zIndex": 4.4,
+      "zDepth": 0.04,
       "gridCols": 28,
       "gridRows": 32,
       "pivot": {
@@ -506,8 +506,8 @@
       "catchlightTag": "right forearm",
       "role": "arm_forearm_r",
       "imageUrl": "/generated/demo-05-amber-maid/optimized/12b2_forearm_r.webp",
-      "zIndex": 13,
-      "zDepth": 0.28,
+      "zIndex": 4.5,
+      "zDepth": 0.06,
       "gridCols": 28,
       "gridRows": 32,
       "pivot": {
@@ -529,12 +529,12 @@
     },
     {
       "id": "arm_puff_r",
-      "label": "右肩独立泡泡袖 · 35% 缓动肩帽",
+      "label": "右肩独立泡泡袖 · 零扭结灯笼袖",
       "catchlightTag": "right puff sleeve",
       "role": "arm_puff_r",
       "imageUrl": "/generated/demo-05-amber-maid/optimized/12b3_puff_r.webp",
-      "zIndex": 14,
-      "zDepth": 0.3,
+      "zIndex": 4.6,
+      "zDepth": 0.08,
       "gridCols": 28,
       "gridRows": 32,
       "pivot": {
