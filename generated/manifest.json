@@ -926,6 +926,234 @@
       "sceneBackgroundTwilightUrl": "/generated/demo-05-amber-maid/scene_bg_twilight.webp"
     },
     {
+      "id": "demo-09-crimson-duchess",
+      "name": "维奥莱特 · 绯夜血月女爵",
+      "subtitle": "UR-02 电影级纪念大厅 · NoobAI-XL 1.1 人景一体原画 + NB3 三层景深剥离 + 1080p Omni 大片 + 真人配音",
+      "sourceImageUrl": "generated/demo-09-crimson-duchess/src_img.webp",
+      "sceneBackgroundUrl": "generated/demo-09-crimson-duchess/scene_bg.webp",
+      "cinemaVideoUrl": "generated/demo-09-crimson-duchess/cinema_intro.mp4",
+      "lightingTheme": "crimson",
+      "faceAtlasRect": [
+        0.5,
+        0.05469,
+        0.71429,
+        0.42969
+      ],
+      "expressionLayers": {
+        "smug": "generated/demo-09-crimson-duchess/optimized/19_face_smug.webp",
+        "shy": "generated/demo-09-crimson-duchess/optimized/19_face_smug.webp"
+      },
+      "voiceBank": {
+        "greeting": "generated/demo-09-crimson-duchess/voice/greeting.mp3",
+        "wine": "generated/demo-09-crimson-duchess/voice/wine.mp3",
+        "cheek": "generated/demo-09-crimson-duchess/voice/cheek.mp3",
+        "stocking": "generated/demo-09-crimson-duchess/voice/stocking.mp3"
+      },
+      "story": {
+        "title": "维奥莱特 · 冯 · 斯卡莱特",
+        "englishTitle": "VIOLET VON SCARLET · CRIMSON DUCHESS OF THE BLOOD-MOON SALON",
+        "era": "血月纪元 · 午夜雨窗",
+        "setting": "黑曜石古堡顶层 · 血月红酒丝绒沙龙",
+        "quote": "呵……血月刚刚升起，这杯陈年勃艮第正好醒透。怎么，阁下抽中我，就只打算站在门廊发呆吗？",
+        "bio": "Latent Gacha 第一期 UR-02 限定纪念大厅主角。采用「先一镜画死 2K 16:9 电影原画，再由 NB3 反向剥离纯净背景 / 角色主体 / 前景虚化蓝玫瑰与真闭眼图集，并由 Omni 1.2 Flash 首尾同帧锁定 1080p 无缝大片」的新一代人景一体管线打造。",
+        "traits": [
+          "NoobAI-XL 1.1 人景一体 16:9 电影级原画 (Seed 20269219)",
+          "NB3 反向无损三层景深剥离（血月雨窗 / 女爵主体 / 前景蓝玫瑰虚化）",
+          "Omni 1.2 Flash 6 秒 1080p 破屏登场大片 + 240ms 无缝接管",
+          "Gemini 3.8 TTS 4 句贵族御姐专属中文语音"
+        ],
+        "lightingNote": "背后冷蓝血月雨窗轮廓光 + 两侧古董黄铜烛台暖琥珀主光 + 丝绒贵妃榻反射红晕 + 前景 f/1.4 暗蓝玫瑰景深虚化",
+        "craftNote": "NoobAI-XL 1.1 (ask_(askzy), dino_(dinoartforame), starshadowmagic) 2-Pass Hires.Fix -> NB3 反向景深拆件 + 真闭眼图集 -> Omni 1.2 Flash 1080p"
+      },
+      "width": 1792,
+      "height": 1024,
+      "createdAt": "2026-12-11T15:48:03.000Z",
+      "stats": {
+        "totalLayers": 5,
+        "apiCalls": 6,
+        "model": "NoobAI-XL 1.1 + NB3 3-Plane Cinema Strip + Omni 1.2 Flash + TTS",
+        "resolution": "1792×1024 Cinema 16:9"
+      },
+      "skinColor": [
+        252,
+        236,
+        230
+      ],
+      "landmarks": {
+        "headCenter": {
+          "x": 0.608,
+          "y": 0.224
+        },
+        "headRadius": {
+          "rx": 0.058,
+          "ry": 0.095
+        },
+        "neckPivot": {
+          "x": 0.625,
+          "y": 0.32
+        },
+        "leftEye": {
+          "x": 0.594,
+          "y": 0.214,
+          "rx": 0.015,
+          "ry": 0.012
+        },
+        "rightEye": {
+          "x": 0.621,
+          "y": 0.211,
+          "rx": 0.016,
+          "ry": 0.012
+        },
+        "leftBrow": {
+          "x": 0.594,
+          "y": 0.194,
+          "w": 0.024
+        },
+        "rightBrow": {
+          "x": 0.621,
+          "y": 0.191,
+          "w": 0.024
+        },
+        "mouth": {
+          "x": 0.607,
+          "y": 0.266,
+          "rx": 0.011,
+          "ry": 0.008
+        },
+        "leftCheek": {
+          "x": 0.588,
+          "y": 0.244,
+          "r": 0.014
+        },
+        "rightCheek": {
+          "x": 0.63,
+          "y": 0.242,
+          "r": 0.014
+        },
+        "chestCenter": {
+          "x": 0.578,
+          "y": 0.432,
+          "r": 0.068
+        },
+        "hairRoots": []
+      },
+      "layers": [
+        {
+          "id": "body",
+          "label": "绯夜女爵 · 16:9 电影人景剥离主体",
+          "catchlightTag": "cinema heroine",
+          "role": "body",
+          "imageUrl": "generated/demo-09-crimson-duchess/optimized/05_body.webp",
+          "zIndex": 5,
+          "zDepth": 0.15,
+          "gridCols": 36,
+          "gridRows": 24,
+          "pivot": {
+            "x": 0.56,
+            "y": 0.72
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.6604,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.1518,
+              0.0801,
+              0.7824,
+              0.9199
+            ]
+          }
+        },
+        {
+          "id": "face",
+          "label": "脸部 · 768px 高密电影面部图集",
+          "catchlightTag": "face",
+          "role": "face",
+          "imageUrl": "generated/demo-09-crimson-duchess/optimized/13_face.webp",
+          "zIndex": 18,
+          "zDepth": 0.42,
+          "gridCols": 30,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.608,
+            "y": 0.224
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.4116,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.0234,
+              0.1146,
+              0.9766,
+              0.8854
+            ]
+          }
+        },
+        {
+          "id": "irides",
+          "label": "眼神辅助层",
+          "catchlightTag": "irides",
+          "role": "accessory",
+          "imageUrl": "generated/demo-09-crimson-duchess/optimized/14_irides.webp",
+          "zIndex": 19,
+          "zDepth": 0.45,
+          "gridCols": 8,
+          "gridRows": 8,
+          "pivot": {
+            "x": 0.608,
+            "y": 0.214
+          },
+          "visible": true
+        },
+        {
+          "id": "face_closed_eyes",
+          "label": "闭眼表情层 (NB3 电影原画级闭眼)",
+          "catchlightTag": "face-closed",
+          "role": "accessory",
+          "imageUrl": "generated/demo-09-crimson-duchess/optimized/16_face_closed_eyes.webp",
+          "zIndex": 21,
+          "zDepth": 0.44,
+          "gridCols": 30,
+          "gridRows": 30,
+          "pivot": {
+            "x": 0.608,
+            "y": 0.224
+          },
+          "visible": false
+        },
+        {
+          "id": "fg_roses",
+          "label": "前景虚化蓝玫瑰 · 电影景深遮挡层",
+          "catchlightTag": "foreground bokeh",
+          "role": "accessory",
+          "imageUrl": "generated/demo-09-crimson-duchess/optimized/07_fg_roses.webp",
+          "zIndex": 25,
+          "zDepth": 1.35,
+          "gridCols": 24,
+          "gridRows": 16,
+          "pivot": {
+            "x": 0.85,
+            "y": 0.85
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9115,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0,
+              0.5352,
+              1,
+              0.4648
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "demo-04-maid-atelier",
       "name": "塞拉菲娜 · 夜蔷薇女仆长",
       "subtitle": "3/4回眸 16层原生RGBA · 可撕20D透肉黑丝 · 月光烛火双色布光",
