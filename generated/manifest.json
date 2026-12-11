@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:21:46.596Z",
+  "generatedAt": "2026-12-11T18:23:03.113Z",
   "characters": [
     {
       "id": "demo-05-amber-maid",
@@ -30,7 +30,7 @@
         "totalLayers": 24,
         "apiCalls": 14,
         "model": "NoobAI-XL 1.1 + NB3 24-Layer Spine2D 6-Layer Route-B Pose-Swap Arms + Cubism 16/16 + Omni 1.2 + TTS",
-        "resolution": "1.5K Body + 1K Face Atlas"
+        "resolution": "1.5K Body + 1K Face Atlas + 2K 4-Layer Hair Atlases"
       },
       "skinColor": [
         254,
@@ -123,84 +123,102 @@
       "layers": [
         {
           "id": "back_hair",
-          "label": "后发 · 赤铜卷发瀑布",
+          "label": "后发 · 2K高密赤铜长卷发瀑布",
           "catchlightTag": "back hair",
           "role": "back_hair",
           "imageUrl": "generated/demo-05-amber-maid/optimized/01_back_hair.webp",
           "zIndex": 0,
           "zDepth": -0.6,
-          "gridCols": 22,
-          "gridRows": 28,
+          "gridCols": 34,
+          "gridRows": 42,
           "pivot": {
             "x": 0.5167,
             "y": 0.1101
           },
           "visible": true,
           "alphaStats": {
-            "transparentRatio": 0.9132,
+            "transparentRatio": 0.5909,
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.3138,
-              0.0599,
-              0.4134,
-              0.3559
+              0.3143,
+              0.0602,
+              0.413,
+              0.3552
             ]
-          }
+          },
+          "uvRect": [
+            0.27669,
+            0.03733,
+            0.76497,
+            0.47135
+          ]
         },
         {
           "id": "hair_tail_l",
-          "label": "左侧赤铜螺旋垂卷",
+          "label": "左侧2K赤铜丝绒螺旋垂卷",
           "catchlightTag": "side hair",
           "role": "hair_tail_l",
           "imageUrl": "generated/demo-05-amber-maid/optimized/02_hair_tail_l.webp",
           "zIndex": 1,
           "zDepth": -0.4,
-          "gridCols": 22,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 44,
           "pivot": {
             "x": 0.432,
             "y": 0.165
           },
           "visible": true,
           "alphaStats": {
-            "transparentRatio": 0.9799,
+            "transparentRatio": 0.8491,
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.3138,
-              0.0655,
-              0.1888,
-              0.3338
+              0.3142,
+              0.0656,
+              0.188,
+              0.3418
             ]
-          }
+          },
+          "uvRect": [
+            0.2487,
+            0.04948,
+            0.61328,
+            0.41406
+          ]
         },
         {
           "id": "hair_tail_r",
-          "label": "右侧赤铜螺旋垂卷",
+          "label": "右侧2K赤铜丝绒螺旋垂卷",
           "catchlightTag": "side hair",
           "role": "hair_tail_r",
           "imageUrl": "generated/demo-05-amber-maid/optimized/03_hair_tail_r.webp",
           "zIndex": 2,
           "zDepth": -0.4,
-          "gridCols": 22,
-          "gridRows": 28,
+          "gridCols": 28,
+          "gridRows": 44,
           "pivot": {
             "x": 0.592,
             "y": 0.175
           },
           "visible": true,
           "alphaStats": {
-            "transparentRatio": 0.9852,
+            "transparentRatio": 0.8293,
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.5208,
-              0.1541,
-              0.2064,
-              0.2422
+              0.5214,
+              0.1543,
+              0.2074,
+              0.2413
             ]
-          }
+          },
+          "uvRect": [
+            0.47786,
+            0.13021,
+            0.76953,
+            0.42188
+          ]
         },
         {
           "id": "back_ribbon_l",
@@ -761,30 +779,36 @@
         },
         {
           "id": "front_hair",
-          "label": "前发 · 蕾丝发带与赤铜空气刘海",
+          "label": "前发 · 2K超精细发丝/空气刘海/蕾丝发带",
           "catchlightTag": "front hair",
           "role": "front_hair",
           "imageUrl": "generated/demo-05-amber-maid/optimized/15_front_hair.webp",
           "zIndex": 20,
           "zDepth": 1.1,
-          "gridCols": 28,
-          "gridRows": 30,
+          "gridCols": 36,
+          "gridRows": 38,
           "pivot": {
             "x": 0.5167,
             "y": 0.0951
           },
           "visible": true,
           "alphaStats": {
-            "transparentRatio": 0.9782,
+            "transparentRatio": 0.7372,
             "minAlpha": 0,
             "maxAlpha": 255,
             "bbox": [
-              0.4128,
-              0.0408,
-              0.2259,
-              0.2439
+              0.3944,
+              0.0412,
+              0.2439,
+              0.2435
             ]
-          }
+          },
+          "uvRect": [
+            0.35807,
+            0.02083,
+            0.6862,
+            0.3125
+          ]
         },
         {
           "id": "face_closed_eyes",
