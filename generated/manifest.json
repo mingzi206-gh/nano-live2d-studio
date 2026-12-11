@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:02:17.696Z",
+  "generatedAt": "2026-12-11T17:28:32.643Z",
   "characters": [
     {
       "id": "demo-05-amber-maid",
@@ -27,9 +27,9 @@
       "height": 2304,
       "createdAt": "2026-12-11T06:08:12.000Z",
       "stats": {
-        "totalLayers": 22,
+        "totalLayers": 24,
         "apiCalls": 14,
-        "model": "NoobAI-XL 1.1 + NB3 22-Layer Spine2D 3-Seg Arms + Cubism 16/16 + Omni 1.2 + TTS",
+        "model": "NoobAI-XL 1.1 + NB3 24-Layer Spine2D 6-Layer Route-B Pose-Swap Arms + Cubism 16/16 + Omni 1.2 + TTS",
         "resolution": "1.5K Body + 1K Face Atlas"
       },
       "skinColor": [
@@ -477,6 +477,33 @@
           }
         },
         {
+          "id": "arm_puff_back_r",
+          "label": "右肩泡泡袖内腔后片 · 6层三明治防穿帮",
+          "catchlightTag": "right puff back",
+          "role": "arm_puff_back_r",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12b0_puff_back_r.webp",
+          "zIndex": 4.25,
+          "zDepth": 0.03,
+          "gridCols": 28,
+          "gridRows": 32,
+          "pivot": {
+            "x": 0.5872,
+            "y": 0.2309
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9937,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.5475,
+              0.2057,
+              0.1139,
+              0.1055
+            ]
+          }
+        },
+        {
           "id": "arm_upper_r",
           "label": "右上臂直筒袖 · Spine2D 刚性段骨",
           "catchlightTag": "right upper arm",
@@ -528,11 +555,14 @@
               0.1367,
               0.1832
             ]
+          },
+          "poseVariants": {
+            "palm": "generated/demo-05-amber-maid/optimized/12b2_forearm_r_palm.webp"
           }
         },
         {
           "id": "arm_puff_r",
-          "label": "右肩独立泡泡袖 · 零扭结灯笼袖",
+          "label": "右肩泡泡袖前片 · Route B 抬臂光影差分",
           "catchlightTag": "right puff sleeve",
           "role": "arm_puff_r",
           "imageUrl": "generated/demo-05-amber-maid/optimized/12b3_puff_r.webp",
@@ -554,6 +584,36 @@
               0.2075,
               0.1068,
               0.1063
+            ]
+          },
+          "poseVariants": {
+            "raised": "generated/demo-05-amber-maid/optimized/12b3_puff_r_raised.webp"
+          }
+        },
+        {
+          "id": "arm_puff_back_l",
+          "label": "左肩泡泡袖内腔后片 · 6层三明治防穿帮",
+          "catchlightTag": "left puff back",
+          "role": "arm_puff_back_l",
+          "imageUrl": "generated/demo-05-amber-maid/optimized/12a0_puff_back_l.webp",
+          "zIndex": 14.8,
+          "zDepth": 0.295,
+          "gridCols": 28,
+          "gridRows": 32,
+          "pivot": {
+            "x": 0.4062,
+            "y": 0.2326
+          },
+          "visible": true,
+          "alphaStats": {
+            "transparentRatio": 0.9918,
+            "minAlpha": 0,
+            "maxAlpha": 255,
+            "bbox": [
+              0.3561,
+              0.2101,
+              0.1016,
+              0.1124
             ]
           }
         },
@@ -609,11 +669,15 @@
               0.2409,
               0.0734
             ]
+          },
+          "poseVariants": {
+            "palm": "generated/demo-05-amber-maid/optimized/12a2_forearm_l_palm.webp",
+            "cheek": "generated/demo-05-amber-maid/optimized/12a2_forearm_l_cheek.webp"
           }
         },
         {
           "id": "arm_puff_l",
-          "label": "左肩独立泡泡袖 · 35% 缓动肩帽",
+          "label": "左肩泡泡袖前片 · Route B 抬臂光影差分",
           "catchlightTag": "left puff sleeve",
           "role": "arm_puff_l",
           "imageUrl": "generated/demo-05-amber-maid/optimized/12a3_puff_l.webp",
@@ -636,6 +700,9 @@
               0.0931,
               0.1072
             ]
+          },
+          "poseVariants": {
+            "raised": "generated/demo-05-amber-maid/optimized/12a3_puff_l_raised.webp"
           }
         },
         {
